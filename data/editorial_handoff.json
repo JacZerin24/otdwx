@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-11-19T22:14:15.109030-06:00",
+    "generated_at": "2026-12-02T02:02:26.135252-06:00",
     "years": "1950-2025",
     "raw_unique_records": 667825,
     "total_candidates": 4323,
@@ -106,63 +106,37 @@
   },
   "plan": [
     {
-      "planned_date": "2026-11-19",
-      "event_id": "nhc-al161999-19991119-landfall_marker",
-      "selection_score": 44.75,
+      "planned_date": "2026-12-02",
+      "event_id": "ncei-8218",
+      "selection_score": 49.33,
       "alternatives": [
-        "ncei-10092386",
-        "ncei-550174",
-        "ncei-10092383"
+        "ncei-10048550",
+        "ncei-10009719",
+        "ncei-66221"
       ],
       "reason_codes": [],
       "status": "researching"
     },
     {
-      "planned_date": "2026-11-20",
-      "event_id": "curated-2022-11-20-northern-indiana-lake-effect",
-      "selection_score": 70.0,
+      "planned_date": "2026-12-03",
+      "event_id": "curated-1978-12-03-bossier-city-f4",
+      "selection_score": 81.0,
       "alternatives": [
-        "ncei-267294",
-        "ncei-5621703",
-        "ncei-200250"
+        "ncei-10029318",
+        "ncei-10029982",
+        "ncei-9979815"
       ],
       "reason_codes": [],
       "status": "researching"
     },
     {
-      "planned_date": "2026-11-21",
-      "event_id": "ncei-10062523",
-      "selection_score": 65.56,
+      "planned_date": "2026-12-04",
+      "event_id": "ncei-274007",
+      "selection_score": 26.67,
       "alternatives": [
-        "curated-1997-11-21-northshore-tornado",
-        "ncei-10153887",
-        "ncei-5620719"
-      ],
-      "reason_codes": [],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-11-22",
-      "event_id": "curated-1992-11-22-indiana-tornadoes",
-      "selection_score": 67.0,
-      "alternatives": [
-        "ncei-10010604",
-        "ncei-421680",
-        "ncei-10010606"
-      ],
-      "reason_codes": [
-        "weather_type -16.0"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-11-23",
-      "event_id": "ncei-1219854",
-      "selection_score": 25.08,
-      "alternatives": [
-        "nhc-al121988-19881123-landfall_marker",
-        "ncei-143311",
-        "ncei-1143746"
+        "ncei-544667",
+        "ncei-870577",
+        "ncei-271971"
       ],
       "reason_codes": [
         "source_id -7.1"
@@ -170,310 +144,87 @@
       "status": "researching"
     },
     {
-      "planned_date": "2026-11-24",
-      "event_id": "nhc-ep222016-20161124-landfall_marker",
-      "selection_score": 46.2,
-      "alternatives": [
-        "nhc-al162016-20161124-landfall_marker",
-        "nhc-al291969-19691124-landfall_marker",
-        "ncei-5272442"
-      ],
-      "reason_codes": [
-        "weather_type -4.8"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-11-25",
-      "event_id": "curated-1950-11-25-great-appalachian-storm",
-      "selection_score": 81.2,
-      "alternatives": [
-        "ncei-10138488",
-        "ncei-1218766",
-        "ncei-478583"
-      ],
-      "reason_codes": [
-        "weather_type -4.8"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-11-26",
-      "event_id": "ncei-5276088",
-      "selection_score": 25.48,
-      "alternatives": [
-        "ncei-5674739",
-        "ncei-6229",
-        "ncei-5721762"
-      ],
-      "reason_codes": [
-        "source_id -5.3",
-        "weather_type -5.7",
-        "weather_type -4.8",
-        "source_id -3.6"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-11-27",
-      "event_id": "ncei-5479881",
-      "selection_score": 15.47,
-      "alternatives": [
-        "ncei-1148806",
-        "ncei-5762",
-        "ncei-420183"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -4.2",
-        "source_id -3.1"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-11-28",
-      "event_id": "ncei-198348",
-      "selection_score": 8.76,
-      "alternatives": [
-        "ncei-10089411",
-        "ncei-10089413",
-        "ncei-860239"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -3.6",
-        "source_id -2.8"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-11-29",
-      "event_id": "ncei-5336514",
-      "selection_score": 3.48,
-      "alternatives": [
-        "ncei-10071109",
-        "ncei-5134",
-        "ncei-5275582"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -3.1",
-        "source_id -2.5"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-11-30",
-      "event_id": "ncei-863301",
-      "selection_score": -3.47,
-      "alternatives": [
-        "ncei-665863",
-        "ncei-665859",
-        "ncei-1066418"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -4.2",
-        "weather_type -3.7",
-        "source_id -2.8",
-        "region -5.0",
-        "source_id -2.3"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-01",
-      "event_id": "curated-1970-12-01-wisconsin-tornadoes",
-      "selection_score": 64.3,
-      "alternatives": [
-        "nhc-al041925-19251201-landfall_marker",
-        "ncei-552151",
-        "ncei-70204"
-      ],
-      "reason_codes": [
-        "weather_type -4.8",
-        "weather_type -3.1",
-        "weather_type -2.8",
-        "region -4.0"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-02",
-      "event_id": "ncei-8218",
-      "selection_score": 3.13,
-      "alternatives": [
-        "ncei-1069470",
-        "ncei-66221",
-        "ncei-5166650"
-      ],
-      "reason_codes": [
-        "region -14.3",
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -4.2",
-        "source_id -3.6",
-        "source_id -3.1",
-        "source_id -2.3",
-        "region -4.3",
-        "source_id -2.0"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-03",
-      "event_id": "curated-1978-12-03-bossier-city-f4",
-      "selection_score": 59.0,
-      "alternatives": [
-        "ncei-10029318",
-        "ncei-10029982",
-        "ncei-5582942"
-      ],
-      "reason_codes": [
-        "weather_type -9.5",
-        "weather_type -3.7",
-        "weather_type -2.6",
-        "region -3.7",
-        "weather_type -2.5"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-04",
-      "event_id": "ncei-544667",
-      "selection_score": 0.29,
-      "alternatives": [
-        "ncei-271971",
-        "ncei-274007",
-        "ncei-1153901"
-      ],
-      "reason_codes": [
-        "source_id -7.1",
-        "source_id -4.2",
-        "source_id -3.6",
-        "source_id -3.1",
-        "source_id -2.8",
-        "source_id -2.5",
-        "weather_type -3.1",
-        "source_id -2.0",
-        "source_id -1.8",
-        "weather_type -2.2"
-      ],
-      "status": "researching"
-    },
-    {
       "planned_date": "2026-12-05",
       "event_id": "curated-1952-12-05-london-great-smog",
-      "selection_score": 84.3,
+      "selection_score": 88.0,
       "alternatives": [
         "ncei-10047316",
         "ncei-488077",
         "ncei-488078"
       ],
-      "reason_codes": [
-        "weather_type -3.7"
-      ],
+      "reason_codes": [],
       "status": "researching"
     },
     {
       "planned_date": "2026-12-06",
       "event_id": "nhc-al202003-20031206-landfall_marker",
-      "selection_score": 36.0,
+      "selection_score": 38.5,
       "alternatives": [
-        "ncei-208530",
         "ncei-5582433",
+        "ncei-866820",
         "ncei-9979829"
       ],
-      "reason_codes": [
-        "weather_type -2.5"
-      ],
+      "reason_codes": [],
       "status": "researching"
     },
     {
       "planned_date": "2026-12-07",
       "event_id": "ncei-1147287",
-      "selection_score": 5.53,
+      "selection_score": 26.03,
       "alternatives": [
         "ncei-200527",
-        "ncei-734882",
-        "ncei-5623952"
+        "ncei-796017",
+        "ncei-734882"
       ],
       "reason_codes": [
         "source_id -5.3",
-        "source_id -3.6",
-        "source_id -2.8",
-        "source_id -2.5",
-        "source_id -2.3",
-        "region -4.3",
-        "weather_type -2.8",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.7"
+        "source_id -3.6"
       ],
       "status": "researching"
     },
     {
       "planned_date": "2026-12-08",
       "event_id": "ncei-5324056",
-      "selection_score": 2.64,
+      "selection_score": 15.64,
       "alternatives": [
         "ncei-5626424",
-        "ncei-204506",
+        "ncei-5626419",
         "ncei-490982"
       ],
       "reason_codes": [
         "source_id -12.0",
         "weather_type -9.5",
         "source_id -4.2",
-        "source_id -3.1",
-        "source_id -2.5",
-        "source_id -2.3",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9",
-        "weather_type -2.2"
+        "source_id -3.1"
       ],
       "status": "researching"
     },
     {
       "planned_date": "2026-12-09",
       "event_id": "ncei-1144360",
-      "selection_score": 8.74,
+      "selection_score": 28.04,
       "alternatives": [
         "ncei-1144554",
         "ncei-205430",
-        "ncei-612029"
+        "ncei-148226"
       ],
       "reason_codes": [
         "source_id -12.0",
         "source_id -7.1",
         "source_id -3.6",
         "weather_type -4.2",
-        "source_id -2.8",
-        "weather_type -3.4",
-        "source_id -2.3",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9",
-        "region -3.5",
-        "weather_type -2.3",
-        "source_id -1.8"
+        "source_id -2.8"
       ],
       "status": "researching"
     },
     {
       "planned_date": "2026-12-10",
       "event_id": "ncei-994196",
-      "selection_score": -7.74,
+      "selection_score": 10.36,
       "alternatives": [
         "ncei-995999",
-        "ncei-5168460",
-        "ncei-264444"
+        "ncei-997130",
+        "ncei-996014"
       ],
       "reason_codes": [
         "region -24.0",
@@ -483,15 +234,7 @@
         "source_id -5.3",
         "source_id -3.1",
         "weather_type -3.7",
-        "source_id -2.5",
-        "weather_type -3.1",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9",
-        "source_id -1.8",
-        "region -3.3",
-        "weather_type -2.2",
-        "source_id -1.7"
+        "source_id -2.5"
       ],
       "status": "researching"
     },
@@ -501,8 +244,8 @@
       "selection_score": 15.9,
       "alternatives": [
         "ncei-5624156",
-        "ncei-1080206",
-        "ncei-553043"
+        "ncei-141840",
+        "ncei-275515"
       ],
       "reason_codes": [
         "weather_type -7.0",
@@ -515,11 +258,11 @@
     {
       "planned_date": "2026-12-12",
       "event_id": "ncei-5167116",
-      "selection_score": -5.39,
+      "selection_score": 5.81,
       "alternatives": [
-        "ncei-1062629",
         "ncei-5166009",
-        "ncei-5169464"
+        "ncei-5169464",
+        "ncei-1062629"
       ],
       "reason_codes": [
         "source_id -7.1",
@@ -527,23 +270,18 @@
         "source_id -4.2",
         "source_id -3.6",
         "source_id -2.5",
-        "source_id -2.1",
-        "source_id -1.9",
-        "region -3.5",
-        "weather_type -2.3",
-        "source_id -1.8",
-        "source_id -1.7"
+        "source_id -2.1"
       ],
       "status": "researching"
     },
     {
       "planned_date": "2026-12-13",
       "event_id": "ncei-1062630",
-      "selection_score": 1.4,
+      "selection_score": 4.9,
       "alternatives": [
         "ncei-1073379",
-        "ncei-351619",
-        "ncei-1301835"
+        "ncei-1301835",
+        "ncei-5177466"
       ],
       "reason_codes": [
         "source_id -12.0",
@@ -553,16 +291,14 @@
         "source_id -3.1",
         "weather_type -3.1",
         "source_id -2.3",
-        "source_id -2.0",
-        "source_id -1.8",
-        "source_id -1.7"
+        "source_id -2.0"
       ],
       "status": "researching"
     },
     {
       "planned_date": "2026-12-14",
       "event_id": "ncei-7245",
-      "selection_score": 14.39,
+      "selection_score": 11.79,
       "alternatives": [
         "ncei-9989654",
         "ncei-7248",
@@ -576,9 +312,9 @@
         "source_id -3.6",
         "source_id -3.1",
         "source_id -2.8",
+        "region -4.3",
         "source_id -2.1",
-        "source_id -1.9",
-        "source_id -1.7"
+        "source_id -1.9"
       ],
       "status": "researching"
     },
@@ -610,9 +346,9 @@
       "event_id": "ncei-5166971",
       "selection_score": 0.65,
       "alternatives": [
-        "ncei-5321893",
         "ncei-669638",
-        "ncei-1004971"
+        "ncei-1004971",
+        "ncei-140585"
       ],
       "reason_codes": [
         "region -24.0",
@@ -1474,6 +1210,377 @@
         "source_id -2.1",
         "source_id -2.0",
         "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-01-18",
+      "event_id": "ncei-554797",
+      "selection_score": -12.78,
+      "alternatives": [
+        "ncei-554798",
+        "ncei-598140",
+        "ncei-549362"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -4.2",
+        "source_id -3.6",
+        "weather_type -4.2",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "weather_type -2.8",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-01-19",
+      "event_id": "ncei-5541122",
+      "selection_score": -12.39,
+      "alternatives": [
+        "ncei-150246",
+        "ncei-73357",
+        "ncei-5569986"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "weather_type -2.5",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-01-20",
+      "event_id": "ncei-427488",
+      "selection_score": -25.18,
+      "alternatives": [
+        "ncei-11206",
+        "ncei-203520",
+        "ncei-358004"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.1",
+        "weather_type -3.7",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-01-21",
+      "event_id": "ncei-676496",
+      "selection_score": -4.16,
+      "alternatives": [
+        "ncei-5685650",
+        "ncei-5685659",
+        "ncei-5684586"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "weather_type -5.7",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "region -4.0",
+        "weather_type -2.6",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-01-22",
+      "event_id": "ncei-673083",
+      "selection_score": -13.96,
+      "alternatives": [
+        "ncei-10092661",
+        "ncei-673010",
+        "ncei-77021"
+      ],
+      "reason_codes": [
+        "weather_type -16.0",
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "weather_type -4.8",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "weather_type -2.5",
+        "source_id -1.9",
+        "region -3.5",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-01-23",
+      "event_id": "ncei-5126874",
+      "selection_score": -27.42,
+      "alternatives": [
+        "ncei-10049738",
+        "ncei-1143589",
+        "ncei-865786"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "weather_type -4.8",
+        "source_id -3.6",
+        "source_id -3.1",
+        "region -5.6",
+        "source_id -2.8",
+        "source_id -2.3",
+        "source_id -2.1",
+        "weather_type -2.6",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-01-24",
+      "event_id": "ncei-10056801",
+      "selection_score": -16.72,
+      "alternatives": [
+        "ncei-9978062",
+        "ncei-429887",
+        "ncei-10056793"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "weather_type -9.5",
+        "source_id -7.1",
+        "weather_type -7.0",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "weather_type -3.7",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8",
+        "weather_type -2.2",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-01-25",
+      "event_id": "ncei-5599773",
+      "selection_score": -29.35,
+      "alternatives": [
+        "ncei-359050",
+        "ncei-5486154",
+        "ncei-1231003"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "weather_type -9.5",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "weather_type -3.7",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.0",
+        "source_id -1.9",
+        "weather_type -2.3",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-01-26",
+      "event_id": "ncei-213638",
+      "selection_score": -41.02,
+      "alternatives": [
+        "ncei-148832",
+        "ncei-5127204",
+        "ncei-10152145"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "region -14.3",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "weather_type -4.2",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -1.9",
+        "weather_type -2.3",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-01-27",
+      "event_id": "ncei-1072875",
+      "selection_score": -26.58,
+      "alternatives": [
+        "ncei-150722",
+        "ncei-149357",
+        "ncei-143094"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "weather_type -3.4",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-01-28",
+      "event_id": "ncei-1072116",
+      "selection_score": -26.74,
+      "alternatives": [
+        "ncei-500996",
+        "ncei-5434636",
+        "ncei-5434731"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "weather_type -7.0",
+        "source_id -5.3",
+        "source_id -4.2",
+        "weather_type -4.8",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "weather_type -2.8",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-01-29",
+      "event_id": "ncei-356780",
+      "selection_score": 1.35,
+      "alternatives": [
+        "ncei-1150332",
+        "ncei-74499",
+        "ncei-938895"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "region -5.6",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-01-30",
+      "event_id": "ncei-804387",
+      "selection_score": -28.76,
+      "alternatives": [
+        "ncei-804848",
+        "ncei-1075739",
+        "ncei-5538557"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "weather_type -5.7",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "weather_type -2.8",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "region -3.5",
         "source_id -1.8",
         "source_id -1.7"
       ],
@@ -2703,605 +2810,70 @@
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "nhc-al161999-19991119-landfall_marker",
-      "event_date": "1999-11-19",
-      "title": "Lenny — landfall marker",
-      "weather_type": "tropical",
-      "region": "Atlantic basin",
-      "location": "18.0N 62.9W (geography unverified)",
-      "country": "Unconfirmed",
-      "source_id": "nhc-hurdat-atlantic",
-      "source_publisher": "NOAA National Hurricane Center",
-      "source_url": "https://www.nhc.noaa.gov/data/hurdat/hurdat2-1851-2025-092326.txt",
-      "source_record_id": "AL161999",
-      "summary": "Best track: 0600 UTC, 18.0N 62.9W, maximum wind 75 kt.",
-      "source_facts": {
-        "wind_kt": 75,
-        "record_marker": "L",
-        "storm_status": "HU"
-      },
-      "base_score": 44.75,
-      "evidence_status": "track_only_needs_impact_verification",
-      "status": "researching",
-      "research_note": "Track point is not evidence of damages. Confirm exact location, local date, impact details."
-    },
-    {
-      "event_id": "ncei-10092386",
-      "event_date": "1973-11-19",
-      "title": "Tornado — CLEVELAND, Oklahoma",
-      "weather_type": "tornado",
-      "region": "South Central",
-      "location": "CLEVELAND, Oklahoma",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1973_c20260323.csv.gz",
-      "source_record_id": "10092386",
-      "summary": "",
-      "source_facts": {
-        "deaths_reported": 3,
-        "injuries_reported": 28,
-        "event_type": "TORNADO",
-        "tornado_rating": "F3"
-      },
-      "base_score": 42.74,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
-      "event_id": "ncei-550174",
-      "event_date": "2014-11-19",
-      "title": "Lake-Effect Snow — NORTHERN ERIE, New York",
+      "event_id": "ncei-554797",
+      "event_date": "2015-01-18",
+      "title": "Winter Weather — DELAWARE, Pennsylvania",
       "weather_type": "winter",
       "region": "Northeast",
-      "location": "NORTHERN ERIE, New York",
+      "location": "DELAWARE, Pennsylvania",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2014_c20260323.csv.gz",
-      "source_record_id": "550174",
-      "summary": "Lake effect snow developed over Eastern Lake Erie and Southern Ontario Wednesday (19) evening on a southwest flow. Cloud to ground lightning was noted near Long Point near the onset of the activity. As the cold air deepened and low level winds veered, the lake band pivoted east and aligned itself wi",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2015_c20260323.csv.gz",
+      "source_record_id": "554797",
+      "summary": "Freezing rain at the onset of a protracted precipitation event resulted in hundreds of accidents, two that had fatalities, across Eastern Pennsylvania during the morning into the early afternoon of the 18th. There were also numerous pedestrian slip and fall accidents. A confluence of meteorological ",
       "source_facts": {
-        "deaths_reported": 3,
-        "injuries_reported": 3,
-        "event_type": "LAKE-EFFECT SNOW",
-        "tornado_rating": ""
-      },
-      "base_score": 39.79,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
-      "event_id": "curated-2022-11-20-northern-indiana-lake-effect",
-      "event_date": "2022-11-20",
-      "title": "November 2022 northern Indiana lake-effect snow",
-      "weather_type": "winter",
-      "region": "Great Lakes",
-      "location": "Northern Indiana",
-      "country": "USA",
-      "source_id": "nws-iwx-case-study",
-      "source_publisher": "NWS Northern Indiana",
-      "source_url": "https://www.weather.gov/iwx/November2022-LES",
-      "source_record_id": "NWS-IWX-Nov2022-LES",
-      "summary": "NWS analysis documents an extended lake-effect snow episode ending around November 20, with snow squalls, shifting bands and localized extreme totals.",
-      "source_facts": {
-        "multi_day_event": true
-      },
-      "base_score": 70,
-      "evidence_status": "official_case_study_needs_editor_review",
-      "status": "researching",
-      "research_note": "Focus on the lake-effect band evolution and the local date; independently confirm any proposed measured snowfall statistic and graphic rights."
-    },
-    {
-      "event_id": "ncei-267294",
-      "event_date": "2010-11-20",
-      "title": "Winter Weather — YORK, Nebraska",
-      "weather_type": "winter",
-      "region": "Great Plains",
-      "location": "YORK, Nebraska",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2010_c20261119.csv.gz",
-      "source_record_id": "267294",
-      "summary": "Light freezing drizzle across the area resulted in slick roads, which played a role in a late evening fatal accident one mile west of the Henderson interchange on Interstate 80. A SUV lost control and crossed the median into an oncoming semi, killing all 4 passengers in the SUV.",
-      "source_facts": {
-        "deaths_reported": 4,
-        "injuries_reported": 0,
+        "deaths_reported": 2,
+        "injuries_reported": 20,
         "event_type": "WINTER WEATHER",
         "tornado_rating": ""
       },
-      "base_score": 37.31,
+      "base_score": 41.32,
       "evidence_status": "source_record_only",
       "status": "researching",
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-5621703",
-      "event_date": "1997-11-20",
-      "title": "Winter Weather — MC KENZIE, North Dakota",
+      "event_id": "ncei-554798",
+      "event_date": "2015-01-18",
+      "title": "Winter Weather — EASTERN MONTGOMERY, Pennsylvania",
       "weather_type": "winter",
-      "region": "Great Plains",
-      "location": "MC KENZIE, North Dakota",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1997_c20260323.csv.gz",
-      "source_record_id": "5621703",
-      "summary": "Freezing drizzle fell across parts of South Central North Dakota most of the afternoon. The deceased was driving a pickup eastbound on I-94 when he lost control of the vehicle and crossed them median hitting a suburban head on. All 8 people in the suburban suffered minor injuries. The deceased's wif",
-      "source_facts": {
-        "deaths_reported": 1,
-        "injuries_reported": 12,
-        "event_type": "WINTER WEATHER",
-        "tornado_rating": ""
-      },
-      "base_score": 35.01,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
-      "event_id": "ncei-10062523",
-      "event_date": "1992-11-21",
-      "title": "Tornado — RANKIN, Mississippi",
-      "weather_type": "tornado",
-      "region": "Gulf Coast",
-      "location": "RANKIN, Mississippi",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1992_c20260323.csv.gz",
-      "source_record_id": "10062523",
-      "summary": "",
-      "source_facts": {
-        "deaths_reported": 10,
-        "injuries_reported": 98,
-        "event_type": "TORNADO",
-        "tornado_rating": "F4"
-      },
-      "base_score": 65.56,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
-      "event_id": "curated-1997-11-21-northshore-tornado",
-      "event_date": "1997-11-21",
-      "title": "St. Tammany–Pearl River County tornado",
-      "weather_type": "tornado",
-      "region": "Gulf Coast",
-      "location": "St. Tammany Parish, Louisiana to Pearl River County, Mississippi",
-      "country": "USA",
-      "source_id": "nws-lix-case-study",
-      "source_publisher": "NWS New Orleans/Baton Rouge",
-      "source_url": "https://www.weather.gov/lix/fallseverewx",
-      "source_record_id": "NWS-LIX-1997-11-21",
-      "summary": "NWS fall severe-weather history identifies a strong tornado crossing St. Tammany Parish and continuing into Pearl River County on November 21, 1997.",
-      "source_facts": {
-        "cross_state_tornado": true
-      },
-      "base_score": 65,
-      "evidence_status": "official_case_study_needs_editor_review",
-      "status": "researching",
-      "research_note": "Cross-reference with NCEI track and rating; ensure individual tornado impacts, and do not duplicate a previously published event."
-    },
-    {
-      "event_id": "ncei-10153887",
-      "event_date": "1992-11-21",
-      "title": "Tornado — HARRIS, Texas",
-      "weather_type": "tornado",
-      "region": "South Central",
-      "location": "HARRIS, Texas",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1992_c20260323.csv.gz",
-      "source_record_id": "10153887",
-      "summary": "",
-      "source_facts": {
-        "deaths_reported": 0,
-        "injuries_reported": 15,
-        "event_type": "TORNADO",
-        "tornado_rating": "F4"
-      },
-      "base_score": 31.32,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
-      "event_id": "curated-1992-11-22-indiana-tornadoes",
-      "event_date": "1992-11-22",
-      "title": "1992 Indiana late-November tornado outbreak",
-      "weather_type": "tornado",
-      "region": "Midwest",
-      "location": "Indiana",
-      "country": "USA",
-      "source_id": "nws-ind-case-study",
-      "source_publisher": "NWS Indianapolis",
-      "source_url": "https://www.weather.gov/ind/nov22_1992tor",
-      "source_record_id": "NWS-IND-1992-11-22",
-      "summary": "The NWS historical account describes 15 tornadoes in Indiana on November 22, 1992, across central and eastern portions of the state.",
-      "source_facts": {
-        "indiana_tornadoes": 15
-      },
-      "base_score": 83,
-      "evidence_status": "official_case_study_needs_editor_review",
-      "status": "researching",
-      "research_note": "Verify 15 is a statewide total, not count for any single tornado. Seek visual showing all tracks."
-    },
-    {
-      "event_id": "ncei-10010604",
-      "event_date": "1992-11-22",
-      "title": "Tornado — PUTNAM, Georgia",
-      "weather_type": "tornado",
-      "region": "Southeast",
-      "location": "PUTNAM, Georgia",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1992_c20260323.csv.gz",
-      "source_record_id": "10010604",
-      "summary": "",
-      "source_facts": {
-        "deaths_reported": 4,
-        "injuries_reported": 55,
-        "event_type": "TORNADO",
-        "tornado_rating": "F4"
-      },
-      "base_score": 54.39,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
-      "event_id": "ncei-421680",
-      "event_date": "2012-11-22",
-      "title": "Dense Fog — JEFFERSON, Texas",
-      "weather_type": "unusual",
-      "region": "South Central",
-      "location": "JEFFERSON, Texas",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2012_c20261119.csv.gz",
-      "source_record_id": "421680",
-      "summary": "A small area of dense fog covered Interstate 10 near Winnie just inside the Jefferson County line during Thanksgiving morning. The fog lead to a chain reaction where wrecks occurred on both sides of the interstate shutting the highway down for most of the day. Between 140 and 150 vehicles were invol",
-      "source_facts": {
-        "deaths_reported": 2,
-        "injuries_reported": 0,
-        "event_type": "DENSE FOG",
-        "tornado_rating": ""
-      },
-      "base_score": 32.18,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
-      "event_id": "nhc-al121988-19881123-landfall_marker",
-      "event_date": "1988-11-23",
-      "title": "Keith — landfall marker",
-      "weather_type": "tropical",
-      "region": "Atlantic basin",
-      "location": "27.3N 82.6W (geography unverified)",
-      "country": "Unconfirmed",
-      "source_id": "nhc-hurdat-atlantic",
-      "source_publisher": "NOAA National Hurricane Center",
-      "source_url": "https://www.nhc.noaa.gov/data/hurdat/hurdat2-1851-2025-092326.txt",
-      "source_record_id": "AL121988",
-      "summary": "Best track: 0700 UTC, 27.3N 82.6W, maximum wind 55 kt.",
-      "source_facts": {
-        "wind_kt": 55,
-        "record_marker": "L",
-        "storm_status": "TS"
-      },
-      "base_score": 39.75,
-      "evidence_status": "track_only_needs_impact_verification",
-      "status": "researching",
-      "research_note": "Track point is not evidence of damages. Confirm exact location, local date, impact details."
-    },
-    {
-      "event_id": "ncei-1219854",
-      "event_date": "2024-11-23",
-      "title": "Flood — AUBURN, California",
-      "weather_type": "flood",
-      "region": "West Coast",
-      "location": "AUBURN, California",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz",
-      "source_record_id": "1219854",
-      "summary": "Placer County Sheriff reported a group of three men went to fish in the North American River, north of Folsom Lake on November 23rd. Two of the men, both 20 years old, got into the water. One of them was swept away by the strong currents and the second man tried to help but was also pulled into the ",
-      "source_facts": {
-        "deaths_reported": 2,
-        "injuries_reported": 0,
-        "event_type": "FLOOD",
-        "tornado_rating": ""
-      },
-      "base_score": 32.18,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
-      "event_id": "ncei-143311",
-      "event_date": "2008-11-23",
-      "title": "Dense Fog — W CENTRAL S.J. VALLEY, California",
-      "weather_type": "unusual",
-      "region": "West Coast",
-      "location": "W CENTRAL S.J. VALLEY, California",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2008_c20260323.csv.gz",
-      "source_record_id": "143311",
-      "summary": "The high pressure ridge that brought record temperatures to the central and southern San Joaquin Valley at mid-month also evaporated moisture from the soil. With moisture in the lowest levels of the airmass over the Valley floor, conditions were primed for dense Tule Fog development. As the high-pre",
-      "source_facts": {
-        "deaths_reported": 1,
-        "injuries_reported": 0,
-        "event_type": "DENSE FOG",
-        "tornado_rating": ""
-      },
-      "base_score": 27.32,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
-      "event_id": "nhc-al162016-20161124-landfall_marker",
-      "event_date": "2016-11-24",
-      "title": "Otto — landfall marker",
-      "weather_type": "tropical",
-      "region": "Atlantic basin",
-      "location": "11.0N 83.8W (geography unverified)",
-      "country": "Unconfirmed",
-      "source_id": "nhc-hurdat-atlantic",
-      "source_publisher": "NOAA National Hurricane Center",
-      "source_url": "https://www.nhc.noaa.gov/data/hurdat/hurdat2-1851-2025-092326.txt",
-      "source_record_id": "AL162016",
-      "summary": "Best track: 1730 UTC, 11.0N 83.8W, maximum wind 100 kt.",
-      "source_facts": {
-        "wind_kt": 100,
-        "record_marker": "L",
-        "storm_status": "HU"
-      },
-      "base_score": 51.0,
-      "evidence_status": "track_only_needs_impact_verification",
-      "status": "researching",
-      "research_note": "Track point is not evidence of damages. Confirm exact location, local date, impact details."
-    },
-    {
-      "event_id": "nhc-ep222016-20161124-landfall_marker",
-      "event_date": "2016-11-24",
-      "title": "Otto — landfall marker",
-      "weather_type": "tropical",
-      "region": "Pacific basin",
-      "location": "11.0N 83.8W (geography unverified)",
-      "country": "Unconfirmed",
-      "source_id": "nhc-hurdat-pacific",
-      "source_publisher": "NOAA National Hurricane Center",
-      "source_url": "https://www.nhc.noaa.gov/data/hurdat/hurdat2-nepac-1949-2025-092926.txt",
-      "source_record_id": "EP222016",
-      "summary": "Best track: 1730 UTC, 11.0N 83.8W, maximum wind 100 kt.",
-      "source_facts": {
-        "wind_kt": 100,
-        "record_marker": "L",
-        "storm_status": "HU"
-      },
-      "base_score": 51.0,
-      "evidence_status": "track_only_needs_impact_verification",
-      "status": "researching",
-      "research_note": "Track point is not evidence of damages. Confirm exact location, local date, impact details."
-    },
-    {
-      "event_id": "nhc-al291969-19691124-landfall_marker",
-      "event_date": "1969-11-24",
-      "title": "Martha — landfall marker",
-      "weather_type": "tropical",
-      "region": "Atlantic basin",
-      "location": "8.8N 81.1W (geography unverified)",
-      "country": "Unconfirmed",
-      "source_id": "nhc-hurdat-atlantic",
-      "source_publisher": "NOAA National Hurricane Center",
-      "source_url": "https://www.nhc.noaa.gov/data/hurdat/hurdat2-1851-2025-092326.txt",
-      "source_record_id": "AL291969",
-      "summary": "Best track: 1800 UTC, 8.8N 81.1W, maximum wind 40 kt.",
-      "source_facts": {
-        "wind_kt": 40,
-        "record_marker": "L",
-        "storm_status": "TS"
-      },
-      "base_score": 36.0,
-      "evidence_status": "track_only_needs_impact_verification",
-      "status": "researching",
-      "research_note": "Track point is not evidence of damages. Confirm exact location, local date, impact details."
-    },
-    {
-      "event_id": "curated-1950-11-25-great-appalachian-storm",
-      "event_date": "1950-11-25",
-      "title": "1950 Great Appalachian Storm and the Snow Bowl",
-      "weather_type": "winter",
-      "region": "Appalachia",
-      "location": "Appalachia and Ohio Valley",
-      "country": "USA",
-      "source_id": "nws-jkl-case-study",
-      "source_publisher": "NWS Jackson KY",
-      "source_url": "https://www.weather.gov/jkl/appalachianstorm1950",
-      "source_record_id": "NWS-JKL-1950-11-25",
-      "summary": "Official meteorological history documents the November 24–29 Great Appalachian Storm, with severe snowfall, wind and major regional impacts.",
-      "source_facts": {
-        "multi_day_event": true
-      },
-      "base_score": 86,
-      "evidence_status": "official_case_study_needs_editor_review",
-      "status": "researching",
-      "research_note": "Use November 25 as a within-event anniversary. Verify specific amounts, local date and visual material."
-    },
-    {
-      "event_id": "ncei-10138488",
-      "event_date": "1987-11-25",
-      "title": "Thunderstorm Wind — MATAGORDA, Texas",
-      "weather_type": "severe_storm",
-      "region": "South Central",
-      "location": "MATAGORDA, Texas",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1987_c20260323.csv.gz",
-      "source_record_id": "10138488",
-      "summary": "",
-      "source_facts": {
-        "deaths_reported": 2,
-        "injuries_reported": 2,
-        "event_type": "THUNDERSTORM WIND",
-        "tornado_rating": ""
-      },
-      "base_score": 25.48,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
-      "event_id": "ncei-1218766",
-      "event_date": "2024-11-25",
-      "title": "Strong Wind — DAVIDSON, Tennessee",
-      "weather_type": "severe_storm",
-      "region": "Ohio Valley",
-      "location": "DAVIDSON, Tennessee",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz",
-      "source_record_id": "1218766",
-      "summary": "Strong winds associated with a cold front downed a tree onto Briley Parkway near Currey Road in south Nashville. A woman, who was fleeing from authorities, drove around a police barricade and crashed into the fallen tree. The crash killed the driver.",
-      "source_facts": {
-        "deaths_reported": 1,
-        "injuries_reported": 0,
-        "event_type": "STRONG WIND",
-        "tornado_rating": ""
-      },
-      "base_score": 25.32,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
-      "event_id": "ncei-5276088",
-      "event_date": "2001-11-26",
-      "title": "Tornado — PARIS, Tennessee",
-      "weather_type": "tornado",
-      "region": "Ohio Valley",
-      "location": "PARIS, Tennessee",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2001_c20260323.csv.gz",
-      "source_record_id": "5276088",
-      "summary": "The tornado touched downed southeast of Paris and moved northeast. Ten homes and buildings were completely destroyed and 46 others were damaged. Two persons were killed when their mobile home was destroyed by the tornado. Numerous trees were knocked down.",
-      "source_facts": {
-        "deaths_reported": 2,
-        "injuries_reported": 12,
-        "event_type": "TORNADO",
-        "tornado_rating": "F3"
-      },
-      "base_score": 44.88,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
-      "event_id": "ncei-6229",
-      "event_date": "2006-11-26",
-      "title": "Winter Weather — BUFFALO, Nebraska",
-      "weather_type": "winter",
-      "region": "Great Plains",
-      "location": "BUFFALO, Nebraska",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2006_c20261119.csv.gz",
-      "source_record_id": "6229",
-      "summary": "Freezing drizzle caused area roads to become slick in spots, especially bridges and overpasses. These conditions may have contributed to a fatal accident on Interstate 80 near the Shelton exit in Buffalo county. The driver of a westbound pickup lost control, cross the median, and collided with an ea",
-      "source_facts": {
-        "deaths_reported": 5,
-        "injuries_reported": 2,
-        "event_type": "WINTER WEATHER",
-        "tornado_rating": ""
-      },
-      "base_score": 43.8,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
-      "event_id": "ncei-5674739",
-      "event_date": "1998-11-26",
-      "title": "Strong Wind — SOUTHERN WORCESTER, Massachusetts",
-      "weather_type": "severe_storm",
       "region": "Northeast",
-      "location": "SOUTHERN WORCESTER, Massachusetts",
+      "location": "EASTERN MONTGOMERY, Pennsylvania",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1998_c20260323.csv.gz",
-      "source_record_id": "5674739",
-      "summary": "An intensifying low pressure system moved northeast across southern New England on Thanksgiving Day. Most of central and eastern Massachusetts was affected by strong winds. Gusty south to southeast winds occurred in advance of the approaching system, and strong west to northwest winds followed in it",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2015_c20260323.csv.gz",
+      "source_record_id": "554798",
+      "summary": "Freezing rain at the onset of a protracted precipitation event resulted in hundreds of accidents, two that had fatalities, across Eastern Pennsylvania during the morning into the early afternoon of the 18th. There were also numerous pedestrian slip and fall accidents. A confluence of meteorological ",
       "source_facts": {
         "deaths_reported": 1,
-        "injuries_reported": 0,
-        "event_type": "STRONG WIND",
+        "injuries_reported": 35,
+        "event_type": "WINTER WEATHER",
         "tornado_rating": ""
       },
-      "base_score": 27.32,
+      "base_score": 38.07,
       "evidence_status": "source_record_only",
       "status": "researching",
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-5479881",
-      "event_date": "2005-11-27",
-      "title": "Wildfire — OSAGE, Oklahoma",
-      "weather_type": "wildfire_weather",
-      "region": "South Central",
-      "location": "OSAGE, Oklahoma",
+      "event_id": "ncei-598140",
+      "event_date": "2015-01-18",
+      "title": "Winter Weather — NORTHWEST HARFORD, Maryland",
+      "weather_type": "winter",
+      "region": "Mid-Atlantic",
+      "location": "NORTHWEST HARFORD, Maryland",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2005_c20260323.csv.gz",
-      "source_record_id": "5479881",
-      "summary": "A powerful low pressure center tracked across the Central Plains on the 27th with a central pressure below 990 mb. A swath of damaging winds and dew point temperatures in the single digits and teens swept into eastern Oklahoma behind the associated dry line during the afternoon and evening of the 27",
-      "source_facts": {
-        "deaths_reported": 1,
-        "injuries_reported": 11,
-        "event_type": "WILDFIRE",
-        "tornado_rating": ""
-      },
-      "base_score": 34.77,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
-      "event_id": "ncei-1148806",
-      "event_date": "2023-11-27",
-      "title": "Dense Fog — LOWER SNAKE RIVER PLAIN, Idaho",
-      "weather_type": "unusual",
-      "region": "Northern Rockies",
-      "location": "LOWER SNAKE RIVER PLAIN, Idaho",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2023_c20261119.csv.gz",
-      "source_record_id": "1148806",
-      "summary": "Localized dense fog developed on interstate 86 just east of Pocatello to the Pocatello airport exit and a 30 vehicle crash occurred with multiple injuries and one death involved. Visibility was under one quarter mile at the Pocatello airport ASOS at the time and Idaho State Patrol determined fog was",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2015_c20260323.csv.gz",
+      "source_record_id": "598140",
+      "summary": "An accident occurred near the intersection of Route 23 and High Point Rd in Forest Hill. The accident was a result of a head-on collision of two cars, resulting in one fatality and three injuries. One of the cars hit a patch of black ice, causing it to cross the median and collide with the on coming",
       "source_facts": {
         "deaths_reported": 1,
         "injuries_reported": 3,
-        "event_type": "DENSE FOG",
+        "event_type": "WINTER WEATHER",
         "tornado_rating": ""
       },
       "base_score": 31.48,
@@ -3310,239 +2882,479 @@
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-5762",
-      "event_date": "2006-11-27",
-      "title": "Dense Fog — EDDY COUNTY PLAINS, New Mexico",
-      "weather_type": "unusual",
-      "region": "Southwest",
-      "location": "EDDY COUNTY PLAINS, New Mexico",
+      "event_id": "ncei-5541122",
+      "event_date": "1996-01-19",
+      "title": "Flood — CULPEPER, Virginia",
+      "weather_type": "flood",
+      "region": "Mid-Atlantic",
+      "location": "CULPEPER, Virginia",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2006_c20261119.csv.gz",
-      "source_record_id": "5762",
-      "summary": "A radio station in Artesia reported an accident that occurred on U.S. Highway 62/180 near Carlsbad. A New Mexico State Police Officer reported that visibility at the time of the accident was around 30 feet. Two cars were involved in the accident. The occupant of one of the cars was not wearing his s",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1996_c20260323.csv.gz",
+      "source_record_id": "5541122",
+      "summary": "***River Flooding***High dewpoint temperatures melted most of the snow on the ground within 12 hours. The snow pack had a liquid equivalent between 2 to 3 inches. Snowmelt, combined with 1 to 3 inches of rain (some locations received nearly 5 inches), caused the worst regional flooding in over 10 ye",
       "source_facts": {
-        "deaths_reported": 1,
-        "injuries_reported": 2,
-        "event_type": "DENSE FOG",
+        "deaths_reported": 4,
+        "injuries_reported": 0,
+        "event_type": "FLOOD",
         "tornado_rating": ""
       },
-      "base_score": 30.61,
+      "base_score": 38.31,
       "evidence_status": "source_record_only",
       "status": "researching",
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-10089411",
-      "event_date": "1988-11-28",
-      "title": "Tornado — WAKE, North Carolina",
-      "weather_type": "tornado",
-      "region": "Southeast",
-      "location": "WAKE, North Carolina",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1988_c20260323.csv.gz",
-      "source_record_id": "10089411",
-      "summary": "",
-      "source_facts": {
-        "deaths_reported": 2,
-        "injuries_reported": 105,
-        "event_type": "TORNADO",
-        "tornado_rating": "F4"
-      },
-      "base_score": 50.17,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
-      "event_id": "ncei-10089413",
-      "event_date": "1988-11-28",
-      "title": "Tornado — NASH, North Carolina",
-      "weather_type": "tornado",
-      "region": "Southeast",
-      "location": "NASH, North Carolina",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1988_c20260323.csv.gz",
-      "source_record_id": "10089413",
-      "summary": "",
-      "source_facts": {
-        "deaths_reported": 2,
-        "injuries_reported": 22,
-        "event_type": "TORNADO",
-        "tornado_rating": "F4"
-      },
-      "base_score": 45.59,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
-      "event_id": "ncei-198348",
-      "event_date": "2009-11-28",
-      "title": "Dust Storm — SOUTHEAST PINAL COUNTY, Arizona",
-      "weather_type": "unusual",
-      "region": "Southwest",
-      "location": "SOUTHEAST PINAL COUNTY, Arizona",
+      "event_id": "ncei-150246",
+      "event_date": "2009-01-19",
+      "title": "High Wind — N & NE ELBERT COUNTY BELOW 6000 FEET / N LINCOLN COUNTY, Colorado",
+      "weather_type": "severe_storm",
+      "region": "Rockies",
+      "location": "N & NE ELBERT COUNTY BELOW 6000 FEET / N LINCOLN COUNTY, Colorado",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
       "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2009_c20261119.csv.gz",
-      "source_record_id": "198348",
-      "summary": "Local areas of blowing dust along Interstate 10 resulted in several vehicle collisions near the Casa Grande and Eloy areas during the morning hours. A fatal collision occurred at approximately 10:30 AM near mile marker 213, between a mini-van and tractor/trailer. Locally dense blowing dust reduced v",
+      "source_record_id": "150246",
+      "summary": "Strong northwest winds gusting to 58 mph occurred over northern Lincoln County. The combination of strong winds and very dry conditions caused areas of blowing dust and dirt to create brownout conditions. As a result, visibilities were restricted to near zero along sections of Interstate 70. Along t",
       "source_facts": {
         "deaths_reported": 2,
-        "injuries_reported": 1,
-        "event_type": "DUST STORM",
+        "injuries_reported": 6,
+        "event_type": "HIGH WIND",
         "tornado_rating": ""
       },
-      "base_score": 34.26,
+      "base_score": 38.02,
       "evidence_status": "source_record_only",
       "status": "researching",
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-10071109",
-      "event_date": "1991-11-29",
-      "title": "Tornado — GREENE, Missouri",
-      "weather_type": "tornado",
+      "event_id": "ncei-73357",
+      "event_date": "2008-01-19",
+      "title": "Cold/Wind Chill — LA PORTE, Indiana",
+      "weather_type": "temperature",
       "region": "Midwest",
-      "location": "GREENE, Missouri",
+      "location": "LA PORTE, Indiana",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1991_c20260323.csv.gz",
-      "source_record_id": "10071109",
-      "summary": "",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2008_c20260323.csv.gz",
+      "source_record_id": "73357",
+      "summary": "Two deaths related to the cold temperatures were reported by local media outlets. A 61 year old woman was found deceased in her home in Michigan City as a result of hypothermia from exposure to the cold inside her home. Family members said that she had tried to conserve in the past for energy and ma",
       "source_facts": {
         "deaths_reported": 2,
-        "injuries_reported": 64,
-        "event_type": "TORNADO",
-        "tornado_rating": "F4"
+        "injuries_reported": 0,
+        "event_type": "COLD/WIND CHILL",
+        "tornado_rating": ""
       },
-      "base_score": 48.71,
+      "base_score": 32.18,
       "evidence_status": "source_record_only",
       "status": "researching",
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-5134",
-      "event_date": "2006-11-29",
-      "title": "Winter Weather — SHAWNEE, Kansas",
+      "event_id": "ncei-11206",
+      "event_date": "2007-01-20",
+      "title": "Heavy Snow — RENO, Kansas",
+      "weather_type": "winter",
+      "region": "Great Plains",
+      "location": "RENO, Kansas",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2007_c20261119.csv.gz",
+      "source_record_id": "11206",
+      "summary": "Snow accumulated 8 inches in Plevna. Additionally, three individuals were killed and three injured when two vehicles lost control and collided near the intersection of U.S. Highway 50 and Kent Road. Another injury accident occurred in Hutchinson.",
+      "source_facts": {
+        "deaths_reported": 3,
+        "injuries_reported": 4,
+        "event_type": "HEAVY SNOW",
+        "tornado_rating": ""
+      },
+      "base_score": 38.46,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-203520",
+      "event_date": "2010-01-20",
+      "title": "Heavy Snow — SOUTH CENTRAL SISKIYOU COUNTY, California",
+      "weather_type": "winter",
+      "region": "West Coast",
+      "location": "SOUTH CENTRAL SISKIYOU COUNTY, California",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2010_c20261119.csv.gz",
+      "source_record_id": "203520",
+      "summary": "A spotter ESE Mount Shasta City reported 10 inches of snow in 9.5 hours between 20/0100 and 20/1030 PST, then 10-12 inches in 12 hours ending at 21/0030 PST. Later he reported a total accumulation of 48 inches of snow in 41.5 hours between 19/1700 and 21/1030 PST. A spotter 4SW Weed reported 24 inch",
+      "source_facts": {
+        "deaths_reported": 1,
+        "injuries_reported": 11,
+        "event_type": "HEAVY SNOW",
+        "tornado_rating": ""
+      },
+      "base_score": 34.77,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-427488",
+      "event_date": "2013-01-20",
+      "title": "Cold/Wind Chill — BROWN, Wisconsin",
+      "weather_type": "temperature",
+      "region": "Great Lakes",
+      "location": "BROWN, Wisconsin",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2013_c20260323.csv.gz",
+      "source_record_id": "427488",
+      "summary": "Brisk northwest winds brought bitterly cold arctic air into Wisconsin. A Green Bay man died of hypothermia outside his home early on the morning of January 21st. Temperatures were in the single digits with wind chills of 10 below to 15 below zero. The man was wearing inadequate clothing for the weat",
+      "source_facts": {
+        "deaths_reported": 1,
+        "injuries_reported": 0,
+        "event_type": "COLD/WIND CHILL",
+        "tornado_rating": ""
+      },
+      "base_score": 27.32,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-676496",
+      "event_date": "2017-01-21",
+      "title": "Tornado — BONHOMIE, Mississippi",
+      "weather_type": "tornado",
+      "region": "Gulf Coast",
+      "location": "BONHOMIE, Mississippi",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2017_c20261119.csv.gz",
+      "source_record_id": "676496",
+      "summary": "This tornado began along Purvis-Oloh Road, about 5 miles west northwest of Purvis. It tracked northeast across portions of Lamar County causing mainly tree damage, uprooting and snapping softwood and hardwood trees. It caused some minor to moderate structural damage as well. The tornado crossed Old ",
+      "source_facts": {
+        "deaths_reported": 4,
+        "injuries_reported": 56,
+        "event_type": "TORNADO",
+        "tornado_rating": "EF3"
+      },
+      "base_score": 57.44,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-5685650",
+      "event_date": "1999-01-21",
+      "title": "Tornado — LITTLE ROCK, Arkansas",
+      "weather_type": "tornado",
+      "region": "South Central",
+      "location": "LITTLE ROCK, Arkansas",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1999_c20260323.csv.gz",
+      "source_record_id": "5685650",
+      "summary": "A strong tornado moved from eastern Saline County into southwest Pulaski County. Trees were downed as the tornado entered Pulaski County, with some roof damage to a business along Interstate 30 about 5 miles southwest of Little Rock. The tornado continued northeast into eastern sections of the downt",
+      "source_facts": {
+        "deaths_reported": 3,
+        "injuries_reported": 72,
+        "event_type": "TORNADO",
+        "tornado_rating": "F3"
+      },
+      "base_score": 55.51,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-5685659",
+      "event_date": "1999-01-21",
+      "title": "Tornado — BEEBE, Arkansas",
+      "weather_type": "tornado",
+      "region": "South Central",
+      "location": "BEEBE, Arkansas",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1999_c20260323.csv.gz",
+      "source_record_id": "5685659",
+      "summary": "A strong tornado was spawned in southern White County just southwest of Beebe. The tornado moved through Beebe causing extensive damage to homes and businesses. Of all the tornadoes in this particular outbreak, the tornado at Beebe was the strongest. The tornado heavily damaged the new Beebe Junior ",
+      "source_facts": {
+        "deaths_reported": 2,
+        "injuries_reported": 29,
+        "event_type": "TORNADO",
+        "tornado_rating": "F3"
+      },
+      "base_score": 49.39,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-673083",
+      "event_date": "2017-01-22",
+      "title": "Tornado — GREGGS, Georgia",
+      "weather_type": "tornado",
+      "region": "Southeast",
+      "location": "GREGGS, Georgia",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2017_c20261119.csv.gz",
+      "source_record_id": "673083",
+      "summary": "This is a continuation of the northeast Brooks county tornado. The tornado then continued into Cook County. Still at EF-3 strength, it swept about 35 manufactured homes into a pile of rubble at the far end of the Sunshine Acres mobile home park. Seven people lost their lives. The tornado then went o",
+      "source_facts": {
+        "deaths_reported": 7,
+        "injuries_reported": 45,
+        "event_type": "TORNADO",
+        "tornado_rating": "EF3"
+      },
+      "base_score": 62.44,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-10092661",
+      "event_date": "1957-01-22",
+      "title": "Tornado — SEQUOYAH, Oklahoma",
+      "weather_type": "tornado",
+      "region": "South Central",
+      "location": "SEQUOYAH, Oklahoma",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1957_c20260323.csv.gz",
+      "source_record_id": "10092661",
+      "summary": "",
+      "source_facts": {
+        "deaths_reported": 10,
+        "injuries_reported": 20,
+        "event_type": "TORNADO",
+        "tornado_rating": "F4"
+      },
+      "base_score": 60.91,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-673010",
+      "event_date": "2017-01-22",
+      "title": "Tornado — PRETORIA, Georgia",
+      "weather_type": "tornado",
+      "region": "Southeast",
+      "location": "PRETORIA, Georgia",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2017_c20261119.csv.gz",
+      "source_record_id": "673010",
+      "summary": "A large, long-track tornado touched down near Dougherty/Baker Co. line and traveled over 70 miles across Dougherty, Worth, Turner, and Wilcox Counties in South Georgia. The tornado lifted just east of Abbeville. The tornado caused significant damage along the track, resulting in 5 fatalities in Alba",
+      "source_facts": {
+        "deaths_reported": 5,
+        "injuries_reported": 32,
+        "event_type": "TORNADO",
+        "tornado_rating": "EF3"
+      },
+      "base_score": 57.99,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-10049738",
+      "event_date": "1969-01-23",
+      "title": "Tornado — COPIAH, Mississippi",
+      "weather_type": "tornado",
+      "region": "Gulf Coast",
+      "location": "COPIAH, Mississippi",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1969_c20260323.csv.gz",
+      "source_record_id": "10049738",
+      "summary": "",
+      "source_facts": {
+        "deaths_reported": 11,
+        "injuries_reported": 140,
+        "event_type": "TORNADO",
+        "tornado_rating": "F4"
+      },
+      "base_score": 67.67,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-5126874",
+      "event_date": "2000-01-23",
+      "title": "Winter Storm — SHAWNEE, Kansas",
       "weather_type": "winter",
       "region": "Great Plains",
       "location": "SHAWNEE, Kansas",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2006_c20261119.csv.gz",
-      "source_record_id": "5134",
-      "summary": "Arctic air followed very mild weather. Then a storm system moved into the plains and dropped a mixture of snow, sleet, freezing rain and freezing drizzle. Numerous non-injury accidents occurred including a school bus in the Topeka area that slid off the road. One indirect fatality occurred with the ",
-      "source_facts": {
-        "deaths_reported": 1,
-        "injuries_reported": 12,
-        "event_type": "WINTER WEATHER",
-        "tornado_rating": ""
-      },
-      "base_score": 35.01,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
-      "event_id": "ncei-5336514",
-      "event_date": "2003-11-29",
-      "title": "High Wind — HILLSBOROUGH, New Hampshire",
-      "weather_type": "severe_storm",
-      "region": "Northeast",
-      "location": "HILLSBOROUGH, New Hampshire",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2003_c20260323.csv.gz",
-      "source_record_id": "5336514",
-      "summary": "High winds brought down trees and power lines in Hillsborough County. A couple was killed in their vehicle when a 4-foot diameter tree blew down and crashed onto their van. About half an hour later, two people were injured when another tree blew down on their car.",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2000_c20260323.csv.gz",
+      "source_record_id": "5126874",
+      "summary": "The storm system mentioned in the previous entry resulted in less than a half inch of snow in the Topeka area yet roads became slick and hazardous resulting in two major traffic accidents near the I-70 and I-470 interchange in west Topeka. The first accident occurred shortly after 2pm when a vehicle",
       "source_facts": {
         "deaths_reported": 2,
         "injuries_reported": 2,
-        "event_type": "HIGH WIND",
+        "event_type": "WINTER STORM",
         "tornado_rating": ""
       },
-      "base_score": 33.48,
+      "base_score": 35.48,
       "evidence_status": "source_record_only",
       "status": "researching",
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-665863",
-      "event_date": "2016-11-30",
-      "title": "Tornado — IDER, Alabama",
+      "event_id": "ncei-1143589",
+      "event_date": "2023-01-23",
+      "title": "Cold/Wind Chill — UPPER SANTA CRUZ RIVER AND ALTAR VALLEYS, Arizona",
+      "weather_type": "temperature",
+      "region": "Southwest",
+      "location": "UPPER SANTA CRUZ RIVER AND ALTAR VALLEYS, Arizona",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2023_c20261119.csv.gz",
+      "source_record_id": "1143589",
+      "summary": "Cold low temperatures in the high single digits to teens, or 15 to 25 degrees below normal, occurred in Patagonia with the lowest temperature of 9 degrees recorded the morning of January 24. The Pima County Medical Examiner determined that hypothermia was the primary cause of death for two individua",
+      "source_facts": {
+        "deaths_reported": 2,
+        "injuries_reported": 0,
+        "event_type": "COLD/WIND CHILL",
+        "tornado_rating": ""
+      },
+      "base_score": 32.18,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-9978062",
+      "event_date": "1964-01-24",
+      "title": "Tornado — SHELBY, Alabama",
       "weather_type": "tornado",
       "region": "Southeast",
-      "location": "IDER, Alabama",
+      "location": "SHELBY, Alabama",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2016_c20261119.csv.gz",
-      "source_record_id": "665863",
-      "summary": "The assessment team was able to connect the previous Rosalie track to the Ider track after observing significant roof damage to single family home with complete destruction to a barn on the property near the intersection of CR-345 and CR-78. Additional points were added along CR-330 to CR-117 (DeKal",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1964_c20260323.csv.gz",
+      "source_record_id": "9978062",
+      "summary": "",
       "source_facts": {
-        "deaths_reported": 1,
-        "injuries_reported": 9,
+        "deaths_reported": 10,
+        "injuries_reported": 6,
         "event_type": "TORNADO",
-        "tornado_rating": "EF3"
+        "tornado_rating": "F4"
       },
-      "base_score": 41.23,
+      "base_score": 57.61,
       "evidence_status": "source_record_only",
       "status": "researching",
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-863301",
-      "event_date": "2019-11-30",
-      "title": "Flash Flood — SEDGEWICKVILLE, Missouri",
-      "weather_type": "flood",
+      "event_id": "ncei-10056801",
+      "event_date": "1967-01-24",
+      "title": "Tornado — ST. LOUIS, Missouri",
+      "weather_type": "tornado",
       "region": "Midwest",
-      "location": "SEDGEWICKVILLE, Missouri",
+      "location": "ST. LOUIS, Missouri",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz",
-      "source_record_id": "863301",
-      "summary": "Flash flooding of two creeks resulted in two separate fatal incidents involving vehicles swept off roads. In the first incident, a vehicle carrying four people was swept away at the low water crossing of the Little Whitewater Creek on County Road 356. This location is several miles south of Sedgwick",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1967_c20260323.csv.gz",
+      "source_record_id": "10056801",
+      "summary": "",
       "source_facts": {
         "deaths_reported": 3,
-        "injuries_reported": 2,
-        "event_type": "FLASH FLOOD",
-        "tornado_rating": ""
+        "injuries_reported": 216,
+        "event_type": "TORNADO",
+        "tornado_rating": "F4"
       },
-      "base_score": 38.93,
+      "base_score": 55.78,
       "evidence_status": "source_record_only",
       "status": "researching",
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-665859",
-      "event_date": "2016-11-30",
-      "title": "Tornado — ROSLIE, Alabama",
-      "weather_type": "tornado",
-      "region": "Southeast",
-      "location": "ROSLIE, Alabama",
+      "event_id": "ncei-429887",
+      "event_date": "2013-01-24",
+      "title": "Ice Storm — SOUTHERN WASATCH FRONT, Utah",
+      "weather_type": "winter",
+      "region": "Rockies",
+      "location": "SOUTHERN WASATCH FRONT, Utah",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2016_c20261119.csv.gz",
-      "source_record_id": "665859",
-      "summary": "Sporadic damage was first observed along CR-71, north of Pisgah with much more widespread tree and structure damage observed CR-71 and CR-60, entering into Rosalie, where the tornado was suspected to touch down. Numerous hardwood and pine softwood trees were observed to be uprooted or snapped along ",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2013_c20260323.csv.gz",
+      "source_record_id": "429887",
+      "summary": "The freezing rain was less significant in the Utah Valley than further northward, but still caused travel difficulties. The slick roads were blamed for 90 accidents in the area, two of which caused injuries. In addition, a highway patrol trooper was injured when an out-of-control car struck a cruise",
+      "source_facts": {
+        "deaths_reported": 1,
+        "injuries_reported": 73,
+        "event_type": "ICE STORM",
+        "tornado_rating": ""
+      },
+      "base_score": 40.23,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-5599773",
+      "event_date": "1997-01-25",
+      "title": "Winter Storm — WASATCH MOUNTAINS SOUTH OF I80, Utah",
+      "weather_type": "winter",
+      "region": "Rockies",
+      "location": "WASATCH MOUNTAINS SOUTH OF I80, Utah",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1997_c20260323.csv.gz",
+      "source_record_id": "5599773",
+      "summary": "A strong winter storm hit Utah during this time. Winds of 50-70 mph were common in the mountains. Hidden peak at the Snowbird ski resort measured a wind gust of 100 mph. Heavy snowfall generally left the mountains with 1-2 feet. 2-5 inches were common in the northern valleys. The Sundance ski resort",
+      "source_facts": {
+        "deaths_reported": 1,
+        "injuries_reported": 20,
+        "event_type": "WINTER STORM",
+        "tornado_rating": ""
+      },
+      "base_score": 36.45,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-5486154",
+      "event_date": "2006-01-25",
+      "title": "Ice Storm — WESTERN MOGOLLON RIM, Arizona",
+      "weather_type": "winter",
+      "region": "Southwest",
+      "location": "WESTERN MOGOLLON RIM, Arizona",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2006_c20261119.csv.gz",
+      "source_record_id": "5486154",
+      "summary": "A low pressure center moving into Arizona and a cold easterly flow into the into the Little Colorado River Valley, White Mountains, and Eastern Mogollon Rim caused widespread freezing drizzle and freezing rain. Law enforcement officers and the general public reported 47 wrecks and roll overs between",
       "source_facts": {
         "deaths_reported": 3,
         "injuries_reported": 0,
-        "event_type": "TORNADO",
-        "tornado_rating": "EF2"
+        "event_type": "ICE STORM",
+        "tornado_rating": ""
       },
       "base_score": 35.64,
       "evidence_status": "source_record_only",
@@ -3550,66 +3362,382 @@
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "curated-1970-12-01-wisconsin-tornadoes",
-      "event_date": "1970-12-01",
-      "title": "1970 early-December Wisconsin tornado outbreak",
-      "weather_type": "tornado",
-      "region": "Great Lakes",
-      "location": "East-central Wisconsin",
+      "event_id": "ncei-359050",
+      "event_date": "2012-01-25",
+      "title": "Flood — UNION VLY, Texas",
+      "weather_type": "flood",
+      "region": "South Central",
+      "location": "UNION VLY, Texas",
       "country": "USA",
-      "source_id": "nws-grb-case-study",
-      "source_publisher": "NWS Green Bay",
-      "source_url": "https://www.weather.gov/grb/120170_tornadoes",
-      "source_record_id": "NWS-GRB-1970-12-01",
-      "summary": "An unusual surge of mild air contributed to December 1 thunderstorms and tornadoes in eastern Wisconsin, including an F3 near Medina.",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2012_c20261119.csv.gz",
+      "source_record_id": "359050",
+      "summary": "Nearly 20 hours of continuous rain resulted in nuisance and low-lying flooding across Hunt County. The county received between 2 to 5 inches of rainfall. The local newspaper reported several people drove into flooded areas and had to be rescued. There were also several minor accidents, but one male ",
       "source_facts": {
-        "f3_reported": true
+        "deaths_reported": 1,
+        "injuries_reported": 0,
+        "event_type": "FLOOD",
+        "tornado_rating": ""
       },
-      "base_score": 79,
-      "evidence_status": "official_case_study_needs_editor_review",
+      "base_score": 27.32,
+      "evidence_status": "source_record_only",
       "status": "researching",
-      "research_note": "Ensure the entire event timing and tornado totals are corroborated. Distinguish tornado-level from outbreak totals."
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "nhc-al041925-19251201-landfall_marker",
-      "event_date": "1925-12-01",
-      "title": "AL041925 — landfall marker",
-      "weather_type": "tropical",
-      "region": "Atlantic basin",
-      "location": "26.3N 81.9W (geography unverified)",
-      "country": "Unconfirmed",
-      "source_id": "nhc-hurdat-atlantic",
-      "source_publisher": "NOAA National Hurricane Center",
-      "source_url": "https://www.nhc.noaa.gov/data/hurdat/hurdat2-1851-2025-092326.txt",
-      "source_record_id": "AL041925",
-      "summary": "Best track: 0300 UTC, 26.3N 81.9W, maximum wind 55 kt.",
+      "event_id": "ncei-148832",
+      "event_date": "2009-01-26",
+      "title": "Ice Storm — WEBSTER, Kentucky",
+      "weather_type": "winter",
+      "region": "Ohio Valley",
+      "location": "WEBSTER, Kentucky",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2009_c20261119.csv.gz",
+      "source_record_id": "148832",
+      "summary": "This historic, prolonged ice storm was called the biggest disaster in modern Kentucky history by the governor of Kentucky. The storm produced at least one inch of ice across western Kentucky. Locally very destructive icing around 1.5 inches occurred from the Mississippi River counties east across Pa",
       "source_facts": {
-        "wind_kt": 55,
-        "record_marker": "L",
-        "storm_status": "TS"
+        "deaths_reported": 4,
+        "injuries_reported": 0,
+        "event_type": "ICE STORM",
+        "tornado_rating": ""
       },
-      "base_score": 39.75,
-      "evidence_status": "track_only_needs_impact_verification",
+      "base_score": 38.31,
+      "evidence_status": "source_record_only",
       "status": "researching",
-      "research_note": "Track point is not evidence of damages. Confirm exact location, local date, impact details."
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-552151",
-      "event_date": "2014-12-01",
-      "title": "Winter Weather — WESTERN MAGIC VALLEY, Idaho",
+      "event_id": "ncei-5127204",
+      "event_date": "2000-01-26",
+      "title": "Winter Storm — COOK INLET, Alaska",
+      "weather_type": "winter",
+      "region": "Alaska",
+      "location": "COOK INLET, Alaska",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2000_c20260323.csv.gz",
+      "source_record_id": "5127204",
+      "summary": "A complex low, preceded by a northward moving front through Prince William Sound and the Kenai Peninsula, moved northward through Prince William Sound Wednesday. On the 'heels' of the low, modified arctic air poured east and southeastward into the Cook Inlet area from the western Alaska range, enhan",
+      "source_facts": {
+        "deaths_reported": 2,
+        "injuries_reported": 0,
+        "event_type": "WINTER STORM",
+        "tornado_rating": ""
+      },
+      "base_score": 32.18,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-213638",
+      "event_date": "2010-01-26",
+      "title": "Cold/Wind Chill — COOK, Illinois",
+      "weather_type": "temperature",
+      "region": "Midwest",
+      "location": "COOK, Illinois",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2010_c20261119.csv.gz",
+      "source_record_id": "213638",
+      "summary": "Low temperatures were in the single digits on January 27th and 28th. An 86 year old woman died on Newland Avenue in Chicago on January 27th due to cold exposure. A 60 year old male died on Austin Road in Chicago on January 28th from hypothermia due to cold exposure.",
+      "source_facts": {
+        "deaths_reported": 2,
+        "injuries_reported": 0,
+        "event_type": "COLD/WIND CHILL",
+        "tornado_rating": ""
+      },
+      "base_score": 30.18,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-150722",
+      "event_date": "2009-01-27",
+      "title": "Ice Storm — TARRANT, Texas",
+      "weather_type": "winter",
+      "region": "South Central",
+      "location": "TARRANT, Texas",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2009_c20261119.csv.gz",
+      "source_record_id": "150722",
+      "summary": "There were almost 600 wrecks in Fort Worth due to icy conditions with 207 of them occurring in one 90 minute period. Most of the accidents occurred on Highway 287 and Interstate 35. Several crashes on I-30 forced its closure near the Parker County line. In Arlington, 50 accidents were reported. One ",
+      "source_facts": {
+        "deaths_reported": 1,
+        "injuries_reported": 75,
+        "event_type": "ICE STORM",
+        "tornado_rating": ""
+      },
+      "base_score": 40.31,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-149357",
+      "event_date": "2009-01-27",
+      "title": "Ice Storm — DALLAS, Texas",
+      "weather_type": "winter",
+      "region": "South Central",
+      "location": "DALLAS, Texas",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2009_c20261119.csv.gz",
+      "source_record_id": "149357",
+      "summary": "Dallas police reported at least 200 wrecks due to icy conditions, while the Rowlett police reported 11. In Farmers Branch, a driver hit a sheet of ice in a parking garage and struck a retaining wall which gave way, plunging the car about 12 feet off the second floor. The driver sustained only minor ",
+      "source_facts": {
+        "deaths_reported": 1,
+        "injuries_reported": 25,
+        "event_type": "ICE STORM",
+        "tornado_rating": ""
+      },
+      "base_score": 37.09,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-1072875",
+      "event_date": "2023-01-27",
+      "title": "Flash Flood — I KIHEI, Hawaii",
+      "weather_type": "flood",
+      "region": "Hawaii",
+      "location": "I KIHEI, Hawaii",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2023_c20261119.csv.gz",
+      "source_record_id": "1072875",
+      "summary": "Flash flooding closed Pulehu Road was above the landfill, South Kihei Road near Kulanihakoi Gulch, and Piilani Highway near Nuu. A firefighter helping to clear flood waters was swept into a storm drain and carried about 800 yards to the ocean at around 1 pm HST. He succumbed to injuries on February ",
+      "source_facts": {
+        "deaths_reported": 1,
+        "injuries_reported": 0,
+        "event_type": "FLASH FLOOD",
+        "tornado_rating": ""
+      },
+      "base_score": 27.32,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-1072116",
+      "event_date": "2023-01-28",
+      "title": "Winter Storm — NORTH SNOWY RANGE FOOTHILLS, Wyoming",
       "weather_type": "winter",
       "region": "Northern Rockies",
-      "location": "WESTERN MAGIC VALLEY, Idaho",
+      "location": "NORTH SNOWY RANGE FOOTHILLS, Wyoming",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2023_c20261119.csv.gz",
+      "source_record_id": "1072116",
+      "summary": "Interstate 80 between Laramie and Rawlins was closed for an extended period of time due to winter conditions and a large scale multi-vehicle accident. A total of 44 cars and trucks were involved with the pileups at mile markers 261 and 266. CoCoRaHS observer near Elk Mountain reported a multiday sno",
+      "source_facts": {
+        "deaths_reported": 1,
+        "injuries_reported": 40,
+        "event_type": "WINTER STORM",
+        "tornado_rating": ""
+      },
+      "base_score": 38.46,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-500996",
+      "event_date": "2014-01-28",
+      "title": "Winter Storm — ELMORE, Alabama",
+      "weather_type": "winter",
+      "region": "Southeast",
+      "location": "ELMORE, Alabama",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
       "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2014_c20260323.csv.gz",
-      "source_record_id": "552151",
-      "summary": "Two fatalities occurred in Jerome County in two separate incidents in the early morning due to snow covered roads. The first accident occurred at 5:37 AM on Interstate 84 near mile marker 179 when the vehicle slid into the median and rolled over. The second occurred at 6:06 AM on Interstate 84 near ",
+      "source_record_id": "500996",
+      "summary": "A mix of winter precipitation resulted in ice and snow accumulations across Elmore county, causing hazardous travel conditions, numerous traffic accidents, and road closures. A light mix of sleet and freezing rain initially fell before changing to all snow. Snow accumulations ranged from one to thre",
+      "source_facts": {
+        "deaths_reported": 2,
+        "injuries_reported": 5,
+        "event_type": "WINTER STORM",
+        "tornado_rating": ""
+      },
+      "base_score": 37.56,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-5434636",
+      "event_date": "2005-01-28",
+      "title": "Cold/Wind Chill — MORRIS, New Jersey",
+      "weather_type": "temperature",
+      "region": "Northeast",
+      "location": "MORRIS, New Jersey",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2005_c20260323.csv.gz",
+      "source_record_id": "5434636",
+      "summary": "The combination of light winds courtesy of being located under a large high pressure system and snow cover produced for many locations one of the coldest mornings of the winter season in New Jersey. Low temperatures were mainly around zero, but some lows in the northwest part of the state were colde",
       "source_facts": {
         "deaths_reported": 2,
         "injuries_reported": 0,
-        "event_type": "WINTER WEATHER",
+        "event_type": "COLD/WIND CHILL",
+        "tornado_rating": ""
+      },
+      "base_score": 32.18,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-356780",
+      "event_date": "2012-01-29",
+      "title": "Wildfire — ALACHUA, Florida",
+      "weather_type": "wildfire_weather",
+      "region": "Southeast",
+      "location": "ALACHUA, Florida",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2012_c20261119.csv.gz",
+      "source_record_id": "356780",
+      "summary": "Very dense fog from the Paynes Prairie wildfire produced zero visibility across Interstate 75 and Highway 441 during the early morning hours. A major car pile-up began around 3:45 am, with numerous vehicles involved including 6 tractor-trailers and at least a dozen passenger vehicles. Crashed extend",
+      "source_facts": {
+        "deaths_reported": 11,
+        "injuries_reported": 18,
+        "event_type": "WILDFIRE",
+        "tornado_rating": ""
+      },
+      "base_score": 57.65,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-1150332",
+      "event_date": "2024-01-29",
+      "title": "Dense Fog — FRESNO - CLOVIS, California",
+      "weather_type": "unusual",
+      "region": "West Coast",
+      "location": "FRESNO - CLOVIS, California",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2024_c20261119.csv.gz",
+      "source_record_id": "1150332",
+      "summary": "Visibility below a quarter mile was reported in west Fresno. Web cameras indicated visibility below 500 feet. At 743 PST a two vehicle accident occurred at the intersection of Chestnut Ave. and Annadale Ave. in southeast Fresno involving a pickup truck and a semi-truck. There were two fatalities as ",
+      "source_facts": {
+        "deaths_reported": 2,
+        "injuries_reported": 0,
+        "event_type": "DENSE FOG",
+        "tornado_rating": ""
+      },
+      "base_score": 32.18,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-74499",
+      "event_date": "2008-01-29",
+      "title": "Strong Wind — FAULKNER, Arkansas",
+      "weather_type": "severe_storm",
+      "region": "South Central",
+      "location": "FAULKNER, Arkansas",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2008_c20260323.csv.gz",
+      "source_record_id": "74499",
+      "summary": "Strong winds caused a tree to fall on a car which was traveling north on Arkansas Highway 285 at Bono. The driver was killed and the passenger was injured. Shingles were blown off of a house in Conway. Several small trees were blown down. Damage was reported to homes and storage sheds. A utility pol",
+      "source_facts": {
+        "deaths_reported": 1,
+        "injuries_reported": 1,
+        "event_type": "STRONG WIND",
+        "tornado_rating": ""
+      },
+      "base_score": 29.4,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-1075739",
+      "event_date": "2023-01-30",
+      "title": "Winter Storm — TARRANT, Texas",
+      "weather_type": "winter",
+      "region": "South Central",
+      "location": "TARRANT, Texas",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2023_c20261119.csv.gz",
+      "source_record_id": "1075739",
+      "summary": "A public report indicated 0.8 inch of sleet near Dalworthington Gardens in Tarrant County. Sleet totals across the county ranged up to 1.3 inches with the highest totals reported in the northeast part of the county. Some freezing rain was also reported with totals less than 0.10 during this timefram",
+      "source_facts": {
+        "deaths_reported": 1,
+        "injuries_reported": 34,
+        "event_type": "WINTER STORM",
+        "tornado_rating": ""
+      },
+      "base_score": 37.98,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-804387",
+      "event_date": "2019-01-30",
+      "title": "Extreme Cold/Wind Chill — CUYAHOGA, Ohio",
+      "weather_type": "temperature",
+      "region": "Ohio Valley",
+      "location": "CUYAHOGA, Ohio",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz",
+      "source_record_id": "804387",
+      "summary": "Extremely cold weather settled over the area on January 30 and 31, bringing the coldest temperatures that the region had seen in four or five years. Low temperatures at Cleveland Hopkins Airport reached -3F on January 30 and -2F on January 31. Low temperatures at Burke Lakefront Airport reached -2F ",
+      "source_facts": {
+        "deaths_reported": 3,
+        "injuries_reported": 0,
+        "event_type": "EXTREME COLD/WIND CHILL",
+        "tornado_rating": ""
+      },
+      "base_score": 35.64,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-804848",
+      "event_date": "2019-01-30",
+      "title": "Extreme Cold/Wind Chill — BOONE, Kentucky",
+      "weather_type": "temperature",
+      "region": "Ohio Valley",
+      "location": "BOONE, Kentucky",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz",
+      "source_record_id": "804848",
+      "summary": "The Cincinnati airport ASOS CVG reported a wind chill of 27 below zero. On 2/2/19, two elderly brothers were found frozen to death in Petersburg. The official date of death is listed as the day they were found, but the most likely date of death would have been 1/30, possibly late on the 29th as ther",
+      "source_facts": {
+        "deaths_reported": 2,
+        "injuries_reported": 0,
+        "event_type": "EXTREME COLD/WIND CHILL",
         "tornado_rating": ""
       },
       "base_score": 32.18,
@@ -3642,49 +3770,49 @@
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-66221",
-      "event_date": "2007-12-02",
-      "title": "High Wind — CENTRAL COAST, Washington",
-      "weather_type": "severe_storm",
-      "region": "West Coast",
-      "location": "CENTRAL COAST, Washington",
+      "event_id": "ncei-10048550",
+      "event_date": "1967-12-02",
+      "title": "Tornado — SCOTT, Mississippi",
+      "weather_type": "tornado",
+      "region": "Gulf Coast",
+      "location": "SCOTT, Mississippi",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2007_c20261119.csv.gz",
-      "source_record_id": "66221",
-      "summary": "Power was out for about 30,000 customers in Grays Harbor county. For the first time ever, all of the main power transmission lines coming into the county were severed. Two line men were injured while trying to repair power lines. Several locations along many highways were closed due to fallen trees ",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1967_c20260323.csv.gz",
+      "source_record_id": "10048550",
+      "summary": "",
       "source_facts": {
-        "deaths_reported": 1,
+        "deaths_reported": 2,
         "injuries_reported": 10,
-        "event_type": "HIGH WIND",
-        "tornado_rating": ""
+        "event_type": "TORNADO",
+        "tornado_rating": "F4"
       },
-      "base_score": 34.51,
+      "base_score": 43.38,
       "evidence_status": "source_record_only",
       "status": "researching",
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-1069470",
-      "event_date": "2022-12-02",
-      "title": "Cold/Wind Chill — SAN FRANCISCO BAY SHORELINE, California",
-      "weather_type": "temperature",
-      "region": "West Coast",
-      "location": "SAN FRANCISCO BAY SHORELINE, California",
+      "event_id": "ncei-10009719",
+      "event_date": "1950-12-02",
+      "title": "Tornado — BOND, Illinois",
+      "weather_type": "tornado",
+      "region": "Midwest",
+      "location": "BOND, Illinois",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz",
-      "source_record_id": "1069470",
-      "summary": "Two deaths were reported by police. Bodies were found in a parked car in a residential neighborhood in South San Francisco just before 6 p.m. Friday. It appears they were burning charcoal or a similar substance for heat ��� which likely filled the car with carbon monoxide, poisoning them. Temperatur",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1950_c20260323.csv.gz",
+      "source_record_id": "10009719",
+      "summary": "",
       "source_facts": {
         "deaths_reported": 2,
-        "injuries_reported": 0,
-        "event_type": "COLD/WIND CHILL",
-        "tornado_rating": ""
+        "injuries_reported": 25,
+        "event_type": "TORNADO",
+        "tornado_rating": "F3"
       },
-      "base_score": 32.18,
+      "base_score": 38.96,
       "evidence_status": "source_record_only",
       "status": "researching",
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
@@ -3807,25 +3935,25 @@
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-271971",
-      "event_date": "2010-12-04",
-      "title": "Winter Weather — NASH, North Carolina",
+      "event_id": "ncei-870577",
+      "event_date": "2019-12-04",
+      "title": "Winter Weather — SAN BERNARDINO COUNTY MOUNTAINS, California",
       "weather_type": "winter",
-      "region": "Southeast",
-      "location": "NASH, North Carolina",
+      "region": "West Coast",
+      "location": "SAN BERNARDINO COUNTY MOUNTAINS, California",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2010_c20261119.csv.gz",
-      "source_record_id": "271971",
-      "summary": "Two to three inches of snow fell across the county. A 16 year old girl from Southern Nash High School was killed when she lost control of her SUV near Elm City at 5:43 pm. The vehicle slid off the road and rolled before striking a tree. The victim was not wearing a seat belt according to Highway pat",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz",
+      "source_record_id": "870577",
+      "summary": "Broadcast media reported a missing hiker on Mount Baldy on December 8th, with treacherous winter weather conditions on the mountain. A search and rescue worker died on December 14th after falling down an icy ravine while searching for the hiker. All search and rescue operations were halted after the",
       "source_facts": {
-        "deaths_reported": 1,
-        "injuries_reported": 2,
+        "deaths_reported": 2,
+        "injuries_reported": 0,
         "event_type": "WINTER WEATHER",
         "tornado_rating": ""
       },
-      "base_score": 30.61,
+      "base_score": 32.18,
       "evidence_status": "source_record_only",
       "status": "researching",
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
@@ -3923,30 +4051,6 @@
       "research_note": "Track point is not evidence of damages. Confirm exact location, local date, impact details."
     },
     {
-      "event_id": "ncei-208530",
-      "event_date": "2009-12-06",
-      "title": "Winter Weather — ELLSWORTH, Kansas",
-      "weather_type": "winter",
-      "region": "Great Plains",
-      "location": "ELLSWORTH, Kansas",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2009_c20261119.csv.gz",
-      "source_record_id": "208530",
-      "summary": "Freezing drizzle caused numerous accidents across the county. A 42 year old Wichita, Kansas woman died in one such accident along Interstate 70 near Wilson, Kansas when the vehicle she was riding in slid into the path of an oncoming semi tractor trailer. The driver was also seriously injured in the ",
-      "source_facts": {
-        "deaths_reported": 1,
-        "injuries_reported": 2,
-        "event_type": "WINTER WEATHER",
-        "tornado_rating": ""
-      },
-      "base_score": 30.61,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
       "event_id": "ncei-5582433",
       "event_date": "1996-12-06",
       "title": "Coastal Flood — NORTHERN WESTCHESTER, New York",
@@ -3966,6 +4070,30 @@
         "tornado_rating": ""
       },
       "base_score": 29.4,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-866820",
+      "event_date": "2019-12-06",
+      "title": "Flood — GISELA, Arizona",
+      "weather_type": "flood",
+      "region": "Southwest",
+      "location": "GISELA, Arizona",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2019_c20261119.csv.gz",
+      "source_record_id": "866820",
+      "summary": "Tonto Creek rose to above action stage for several days due to heavy rain and melting snow. During the initial increase in flow, a vehicle attempted ford the creek at a low water crossing. The vehicle was washed downstream and one person in the vehicle died. This happened around 621 PM.",
+      "source_facts": {
+        "deaths_reported": 1,
+        "injuries_reported": 0,
+        "event_type": "FLOOD",
+        "tornado_rating": ""
+      },
+      "base_score": 26.32,
       "evidence_status": "source_record_only",
       "status": "researching",
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
@@ -4019,25 +4147,25 @@
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-734882",
-      "event_date": "2017-12-07",
-      "title": "Cold/Wind Chill — KENEDY, Texas",
-      "weather_type": "temperature",
+      "event_id": "ncei-796017",
+      "event_date": "2018-12-07",
+      "title": "Flash Flood — MARTINDALE, Texas",
+      "weather_type": "flood",
       "region": "South Central",
-      "location": "KENEDY, Texas",
+      "location": "MARTINDALE, Texas",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2017_c20261119.csv.gz",
-      "source_record_id": "734882",
-      "summary": "US Border Patrol reported the death of two undocumented immigrants on the King Ranch in Kenedy County, TX, during the afternoon of December 7, due to hypothermia, as indicated by medical staff who discovered the bodies. One death was to a 28 year old man who literally gave the clothes off his back t",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2018_c20261119.csv.gz",
+      "source_record_id": "796017",
+      "summary": "Thunderstorms produced heavy rain that led to flash flooding sending Morrison Creek over SE River Rd. outside Martindale. Two people were killed when their vehicle was swept into the flood waters.",
       "source_facts": {
-        "deaths_reported": 1,
-        "injuries_reported": 2,
-        "event_type": "COLD/WIND CHILL",
+        "deaths_reported": 2,
+        "injuries_reported": 0,
+        "event_type": "FLASH FLOOD",
         "tornado_rating": ""
       },
-      "base_score": 30.61,
+      "base_score": 28.18,
       "evidence_status": "source_record_only",
       "status": "researching",
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
@@ -4091,25 +4219,25 @@
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-204506",
-      "event_date": "2009-12-08",
-      "title": "Blizzard — PLYMOUTH, Iowa",
+      "event_id": "ncei-5626419",
+      "event_date": "1997-12-08",
+      "title": "Winter Storm — LARAMIE RANGE, Wyoming",
       "weather_type": "winter",
-      "region": "Upper Midwest",
-      "location": "PLYMOUTH, Iowa",
+      "region": "Northern Rockies",
+      "location": "LARAMIE RANGE, Wyoming",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2009_c20261119.csv.gz",
-      "source_record_id": "204506",
-      "summary": "New snowfall of 5 to 7 inches was accompanied by north to northwest winds sustained at 30 to 40 mph, with gusts up to 50 mph. These strong winds produced widespread blizzard conditions beginning a little after midnight on December 9th. Schools and many businesses were closed on December 9th, as the ",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d1997_c20260323.csv.gz",
+      "source_record_id": "5626419",
+      "summary": "Winter storm conditions caused by fresh snow and strong winds contributed to 76 accidents from 2200 12/08 to 1700 12/10 in Laramie and Albany counties. 17 of the accidents involved injuries, the exact number of which are not known. 21 passengers on a bus were injured 12/10 when the bus rear-ended an",
       "source_facts": {
         "deaths_reported": 1,
-        "injuries_reported": 1,
-        "event_type": "BLIZZARD",
+        "injuries_reported": 5,
+        "event_type": "WINTER STORM",
         "tornado_rating": ""
       },
-      "base_score": 29.4,
+      "base_score": 32.69,
       "evidence_status": "source_record_only",
       "status": "researching",
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
@@ -4235,25 +4363,25 @@
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-5168460",
-      "event_date": "2000-12-10",
-      "title": "Extreme Cold/Wind Chill — MORTON, North Dakota",
-      "weather_type": "temperature",
-      "region": "Great Plains",
-      "location": "MORTON, North Dakota",
+      "event_id": "ncei-997130",
+      "event_date": "2021-12-10",
+      "title": "Tornado — SAMFORD, Missouri",
+      "weather_type": "tornado",
+      "region": "Midwest",
+      "location": "SAMFORD, Missouri",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2000_c20260323.csv.gz",
-      "source_record_id": "5168460",
-      "summary": "A frigid airmass covered the northern plains over an extended time period with subzero temperatures and dangerous wind chills.In western Morton county, in the city of Hebron, a women died due to exposure while walking home early sunday morning.Early morning temperature was 18 below zero with wind ch",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2021_c20261119.csv.gz",
+      "source_record_id": "997130",
+      "summary": "The tornado seemed to reach its peak intensity as it moved into Pemiscot County, Missouri from Dunklin County, Missouri. A home along County Road 454 was substantially damaged. Further northeast, near Highway J and County Road 407, two homes were completely destroyed with debris carried off to the n",
       "source_facts": {
-        "deaths_reported": 1,
-        "injuries_reported": 0,
-        "event_type": "EXTREME COLD/WIND CHILL",
-        "tornado_rating": ""
+        "deaths_reported": 3,
+        "injuries_reported": 11,
+        "event_type": "TORNADO",
+        "tornado_rating": "EF4"
       },
-      "base_score": 27.32,
+      "base_score": 57.09,
       "evidence_status": "source_record_only",
       "status": "researching",
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
@@ -4306,22 +4434,22 @@
       "research_note": "Track point is not evidence of damages. Confirm exact location, local date, impact details."
     },
     {
-      "event_id": "ncei-1080206",
-      "event_date": "2022-12-11",
-      "title": "Strong Wind — NORTHERN SALINAS VALLEY / HOLLISTER VALLEY / CARMEL VALLEY, California",
-      "weather_type": "severe_storm",
-      "region": "West Coast",
-      "location": "NORTHERN SALINAS VALLEY / HOLLISTER VALLEY / CARMEL VALLEY, California",
+      "event_id": "ncei-141840",
+      "event_date": "2008-12-11",
+      "title": "Ice Storm — EASTERN SCHENECTADY, New York",
+      "weather_type": "winter",
+      "region": "Northeast",
+      "location": "EASTERN SCHENECTADY, New York",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz",
-      "source_record_id": "1080206",
-      "summary": "Around 3:30 AM, an eucalyptus tree fell on a Toyota Prius heading southbound in the number two lane on US Highway 101 at Rocks Road/Canon Road near Aromas, injuring three people inside. A GMC Sierra heading southbound in the number one lane then crashed into the tree, killing the solo driver. A BMW ",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2008_c20260323.csv.gz",
+      "source_record_id": "141840",
+      "summary": "Significant ice accretion from freezing rain of 0.50 to 1.0 inch led to widespread downed trees, tree limbs and power lines. Hardest hit areas included Niskayuna and Schenectady.||In addition, a couple died in their home in Glenville as a result of carbon monoxide poisoning from a generator being us",
       "source_facts": {
         "deaths_reported": 2,
         "injuries_reported": 0,
-        "event_type": "STRONG WIND",
+        "event_type": "ICE STORM",
         "tornado_rating": ""
       },
       "base_score": 32.18,
@@ -4354,30 +4482,6 @@
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-1062629",
-      "event_date": "2022-12-12",
-      "title": "Blizzard — MELLETTE, South Dakota",
-      "weather_type": "winter",
-      "region": "Great Plains",
-      "location": "MELLETTE, South Dakota",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2022_c20261119.csv.gz",
-      "source_record_id": "1062629",
-      "summary": "A powerful winter storm moved slowly across the central and northern Plains to the upper Midwest; bringing heavy snow, some mixed precipitation, strong winds, and periods of blizzard or near blizzard conditions across the plains for a multi-day period. Snowfall was heaviest from northwestern to sout",
-      "source_facts": {
-        "deaths_reported": 1,
-        "injuries_reported": 0,
-        "event_type": "BLIZZARD",
-        "tornado_rating": ""
-      },
-      "base_score": 27.32,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
       "event_id": "ncei-5166009",
       "event_date": "2000-12-12",
       "title": "High Wind — BERKS, Pennsylvania",
@@ -4390,6 +4494,30 @@
       "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2000_c20260323.csv.gz",
       "source_record_id": "5166009",
       "summary": "A rapidly intensifying low pressure system and its associated cold front produced high winds across Eastern Pennsylvania during the morning of the 12th. Peak wind gusts ranged between 50 and 60 mph. A 50-year-old man was killed in Alsace Township (Berks County) when a tree fell onto his pickup truck",
+      "source_facts": {
+        "deaths_reported": 1,
+        "injuries_reported": 0,
+        "event_type": "HIGH WIND",
+        "tornado_rating": ""
+      },
+      "base_score": 27.32,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-5169464",
+      "event_date": "2000-12-12",
+      "title": "High Wind — NORTHERN WESTCHESTER, New York",
+      "weather_type": "severe_storm",
+      "region": "Northeast",
+      "location": "NORTHERN WESTCHESTER, New York",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2000_c20260323.csv.gz",
+      "source_record_id": "5169464",
+      "summary": "High winds developed rapidly in an unstable air mass following the passage of a strong cold front across the area. Several measured peak wind gusts were at least 58 mph. They were responsible for causing 1 death and at least 6 injuries, as follows: At 9:05 am, a tree fell through a car wind shield a",
       "source_facts": {
         "deaths_reported": 1,
         "injuries_reported": 0,
@@ -4450,22 +4578,22 @@
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-351619",
-      "event_date": "2011-12-13",
-      "title": "Dense Fog — HALE, Texas",
-      "weather_type": "unusual",
-      "region": "South Central",
-      "location": "HALE, Texas",
+      "event_id": "ncei-1301835",
+      "event_date": "2025-12-13",
+      "title": "Winter Weather — COLES, Illinois",
+      "weather_type": "winter",
+      "region": "Midwest",
+      "location": "COLES, Illinois",
       "country": "USA",
       "source_id": "ncei-storm-events",
       "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2011_c20261119.csv.gz",
-      "source_record_id": "351619",
-      "summary": "Fog developed during the afternoon hours across the region and became dense across Hale County. A woman traveling northbound on Interstate 27 in Hale County crossed the median and was struck by a vehicle traveling southbound. The woman in the northbound vehicle was killed while the driver of the oth",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2025_c20261119.csv.gz",
+      "source_record_id": "1301835",
+      "summary": "Weather observers measured 3 to 5 inches of snow across Coles County...including 4.4 inches in Charleston. Due to snow-covered and slick roadways, numerous traffic accidents occurred. A multi-vehicle crash on southbound I-57 near mile marker 193 resulted in one death and one injury, as well as the c",
       "source_facts": {
         "deaths_reported": 1,
         "injuries_reported": 1,
-        "event_type": "DENSE FOG",
+        "event_type": "WINTER WEATHER",
         "tornado_rating": ""
       },
       "base_score": 29.4,
@@ -4642,30 +4770,6 @@
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
     },
     {
-      "event_id": "ncei-5321893",
-      "event_date": "2002-12-16",
-      "title": "Flood — FALLBROOK, California",
-      "weather_type": "flood",
-      "region": "West Coast",
-      "location": "FALLBROOK, California",
-      "country": "USA",
-      "source_id": "ncei-storm-events",
-      "source_publisher": "NOAA NCEI Storm Events",
-      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2002_c20260323.csv.gz",
-      "source_record_id": "5321893",
-      "summary": "Almost two inches of rain fell in a two hour period, causing low lying roads and most creeks to flood. In Carlsbad, 5 women tried to cross a flooded bridge in a car, which stalled midway then floated downstream and overturned. Two women escaped, the other three drowned. Mudslides closed roads in Fal",
-      "source_facts": {
-        "deaths_reported": 3,
-        "injuries_reported": 2,
-        "event_type": "FLOOD",
-        "tornado_rating": ""
-      },
-      "base_score": 38.93,
-      "evidence_status": "source_record_only",
-      "status": "researching",
-      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
-    },
-    {
       "event_id": "ncei-669638",
       "event_date": "2016-12-16",
       "title": "Winter Weather — MARION, Indiana",
@@ -4685,6 +4789,30 @@
         "tornado_rating": ""
       },
       "base_score": 35.64,
+      "evidence_status": "source_record_only",
+      "status": "researching",
+      "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
+    },
+    {
+      "event_id": "ncei-1004971",
+      "event_date": "2021-12-16",
+      "title": "Winter Weather — DICKINSON, Michigan",
+      "weather_type": "winter",
+      "region": "Great Lakes",
+      "location": "DICKINSON, Michigan",
+      "country": "USA",
+      "source_id": "ncei-storm-events",
+      "source_publisher": "NOAA NCEI Storm Events",
+      "source_url": "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/StormEvents_details-ftp_v1.0_d2021_c20261119.csv.gz",
+      "source_record_id": "1004971",
+      "summary": "Snow and poor visibility from blowing snow likely contributed to a fatal accident in Sagola Township on the afternoon of the 16th. Sheriff deputies were dispatched on 125 pm CST to Highway M-95 near Tobin Lane. A Jeep Liberty was southbound when the driver lost control, crossed the center lane and c",
+      "source_facts": {
+        "deaths_reported": 2,
+        "injuries_reported": 0,
+        "event_type": "WINTER WEATHER",
+        "tornado_rating": ""
+      },
+      "base_score": 32.18,
       "evidence_status": "source_record_only",
       "status": "researching",
       "research_note": "Check exact dates, impacts, individual-event vs outbreak totals, source updates, and media rights."
