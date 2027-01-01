@@ -1,6 +1,6 @@
 {
   "metadata": {
-    "generated_at": "2026-12-02T02:02:26.135252-06:00",
+    "generated_at": "2027-01-01T12:18:13.840043-06:00",
     "years": "1950-2025",
     "raw_unique_records": 667825,
     "total_candidates": 4323,
@@ -103042,693 +103042,15 @@
   ],
   "plan": [
     {
-      "planned_date": "2026-12-02",
-      "event_id": "ncei-8218",
-      "selection_score": 49.33,
-      "alternatives": [
-        "ncei-10048550",
-        "ncei-10009719",
-        "ncei-66221"
-      ],
-      "reason_codes": [],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-03",
-      "event_id": "curated-1978-12-03-bossier-city-f4",
-      "selection_score": 81.0,
-      "alternatives": [
-        "ncei-10029318",
-        "ncei-10029982",
-        "ncei-9979815"
-      ],
-      "reason_codes": [],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-04",
-      "event_id": "ncei-274007",
-      "selection_score": 26.67,
-      "alternatives": [
-        "ncei-544667",
-        "ncei-870577",
-        "ncei-271971"
-      ],
-      "reason_codes": [
-        "source_id -7.1"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-05",
-      "event_id": "curated-1952-12-05-london-great-smog",
-      "selection_score": 88.0,
-      "alternatives": [
-        "ncei-10047316",
-        "ncei-488077",
-        "ncei-488078"
-      ],
-      "reason_codes": [],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-06",
-      "event_id": "nhc-al202003-20031206-landfall_marker",
-      "selection_score": 38.5,
-      "alternatives": [
-        "ncei-5582433",
-        "ncei-866820",
-        "ncei-9979829"
-      ],
-      "reason_codes": [],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-07",
-      "event_id": "ncei-1147287",
-      "selection_score": 26.03,
-      "alternatives": [
-        "ncei-200527",
-        "ncei-796017",
-        "ncei-734882"
-      ],
-      "reason_codes": [
-        "source_id -5.3",
-        "source_id -3.6"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-08",
-      "event_id": "ncei-5324056",
-      "selection_score": 15.64,
-      "alternatives": [
-        "ncei-5626424",
-        "ncei-5626419",
-        "ncei-490982"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "weather_type -9.5",
-        "source_id -4.2",
-        "source_id -3.1"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-09",
-      "event_id": "ncei-1144360",
-      "selection_score": 28.04,
-      "alternatives": [
-        "ncei-1144554",
-        "ncei-205430",
-        "ncei-148226"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -3.6",
-        "weather_type -4.2",
-        "source_id -2.8"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-10",
-      "event_id": "ncei-994196",
-      "selection_score": 10.36,
-      "alternatives": [
-        "ncei-995999",
-        "ncei-997130",
-        "ncei-996014"
-      ],
-      "reason_codes": [
-        "region -24.0",
-        "weather_type -16.0",
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -3.1",
-        "weather_type -3.7",
-        "source_id -2.5"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-11",
-      "event_id": "nhc-al172007-20071211-landfall_marker",
-      "selection_score": 15.9,
-      "alternatives": [
-        "ncei-5624156",
-        "ncei-141840",
-        "ncei-275515"
-      ],
-      "reason_codes": [
-        "weather_type -7.0",
-        "region -7.2",
-        "weather_type -4.8",
-        "source_id -3.6"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-12",
-      "event_id": "ncei-5167116",
-      "selection_score": 5.81,
-      "alternatives": [
-        "ncei-5166009",
-        "ncei-5169464",
-        "ncei-1062629"
-      ],
-      "reason_codes": [
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -4.2",
-        "source_id -3.6",
-        "source_id -2.5",
-        "source_id -2.1"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-13",
-      "event_id": "ncei-1062630",
-      "selection_score": 4.9,
-      "alternatives": [
-        "ncei-1073379",
-        "ncei-1301835",
-        "ncei-5177466"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -5.3",
-        "source_id -4.2",
-        "source_id -3.6",
-        "source_id -3.1",
-        "weather_type -3.1",
-        "source_id -2.3",
-        "source_id -2.0"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-14",
-      "event_id": "ncei-7245",
-      "selection_score": 11.79,
-      "alternatives": [
-        "ncei-9989654",
-        "ncei-7248",
-        "ncei-5576438"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "weather_type -9.5",
-        "source_id -7.1",
-        "source_id -4.2",
-        "source_id -3.6",
-        "source_id -3.1",
-        "source_id -2.8",
-        "region -4.3",
-        "source_id -2.1",
-        "source_id -1.9"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-15",
-      "event_id": "ncei-4736",
-      "selection_score": -11.52,
-      "alternatives": [
-        "ncei-994020",
-        "ncei-860583",
-        "ncei-5483437"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -3.6",
-        "source_id -3.1",
-        "source_id -2.8",
-        "source_id -2.5",
-        "weather_type -2.8",
-        "source_id -2.0",
-        "source_id -1.8"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-16",
-      "event_id": "ncei-5166971",
-      "selection_score": 0.65,
-      "alternatives": [
-        "ncei-669638",
-        "ncei-1004971",
-        "ncei-140585"
-      ],
-      "reason_codes": [
-        "region -24.0",
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -4.2",
-        "weather_type -4.2",
-        "source_id -3.1",
-        "weather_type -3.7",
-        "source_id -2.8",
-        "source_id -2.5",
-        "source_id -2.3",
-        "source_id -1.9",
-        "weather_type -2.3",
-        "source_id -1.7"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-17",
-      "event_id": "ncei-669815",
-      "selection_score": -18.82,
-      "alternatives": [
-        "ncei-670095",
-        "ncei-997644",
-        "ncei-5160459"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -5.3",
-        "weather_type -5.7",
-        "source_id -4.2",
-        "source_id -3.6",
-        "source_id -2.8",
-        "source_id -2.5",
-        "source_id -2.3",
-        "source_id -2.1",
-        "weather_type -2.3",
-        "source_id -1.8"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-18",
-      "event_id": "nhc-cp051997-19971218-peak_wind",
-      "selection_score": 11.0,
-      "alternatives": [
-        "ncei-10008665",
-        "ncei-5676985",
-        "ncei-5482580"
-      ],
-      "reason_codes": [
-        "offshore_peak_without_impact_corroboration -26",
-        "weather_type -3.7",
-        "weather_type -2.8",
-        "weather_type -2.5"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-19",
-      "event_id": "ncei-352561",
-      "selection_score": -6.49,
-      "alternatives": [
-        "ncei-9980864",
-        "ncei-357315",
-        "ncei-418711"
-      ],
-      "reason_codes": [
-        "weather_type -9.5",
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -4.2",
-        "source_id -3.6",
-        "weather_type -4.2",
-        "source_id -3.1",
-        "source_id -2.8",
-        "source_id -2.3",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-20",
-      "event_id": "ncei-5626885",
-      "selection_score": -15.54,
-      "alternatives": [
-        "ncei-5620119",
-        "ncei-5577849",
-        "ncei-549926"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -5.3",
-        "source_id -4.2",
-        "source_id -3.6",
-        "source_id -3.1",
-        "source_id -2.8",
-        "source_id -2.5",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9",
-        "region -3.5",
-        "source_id -1.8"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-21",
-      "event_id": "ncei-10060670",
-      "selection_score": -3.65,
-      "alternatives": [
-        "ncei-143477",
-        "ncei-10062352",
-        "ncei-484469"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -4.2",
-        "weather_type -4.8",
-        "source_id -3.6",
-        "source_id -3.1",
-        "source_id -2.8",
-        "source_id -2.5",
-        "source_id -2.3",
-        "weather_type -2.6",
-        "source_id -2.0",
-        "weather_type -2.5",
-        "source_id -1.9",
-        "source_id -1.8",
-        "source_id -1.7"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-22",
-      "event_id": "ncei-200377",
-      "selection_score": -16.64,
-      "alternatives": [
-        "ncei-1064379",
-        "ncei-79034",
-        "ncei-205490"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "region -10.5",
-        "source_id -5.3",
-        "source_id -3.6",
-        "source_id -3.1",
-        "weather_type -3.7",
-        "source_id -2.8",
-        "source_id -2.5",
-        "source_id -2.3",
-        "source_id -2.1",
-        "source_id -1.9",
-        "source_id -1.8",
-        "source_id -1.7"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-23",
-      "event_id": "ncei-610236",
-      "selection_score": -6.17,
-      "alternatives": [
-        "ncei-610235",
-        "ncei-1070868",
-        "ncei-552175"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "weather_type -9.5",
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -4.2",
-        "source_id -3.1",
-        "weather_type -3.7",
-        "source_id -2.8",
-        "source_id -2.5",
-        "source_id -2.3",
-        "source_id -2.1",
-        "source_id -2.0",
-        "weather_type -2.3",
-        "source_id -1.8",
-        "weather_type -2.2",
-        "source_id -1.7"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-24",
-      "event_id": "ncei-552229",
-      "selection_score": -19.82,
-      "alternatives": [
-        "ncei-148180",
-        "ncei-148178",
-        "ncei-611273"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -4.2",
-        "weather_type -4.8",
-        "source_id -3.6",
-        "weather_type -3.7",
-        "source_id -2.8",
-        "source_id -2.5",
-        "source_id -2.3",
-        "source_id -2.1",
-        "weather_type -2.6",
-        "source_id -2.0",
-        "source_id -1.9",
-        "source_id -1.7"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-25",
-      "event_id": "ncei-727619",
-      "selection_score": -12.26,
-      "alternatives": [
-        "ncei-727635",
-        "ncei-5328282",
-        "ncei-148072"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -4.2",
-        "source_id -3.6",
-        "source_id -3.1",
-        "source_id -2.5",
-        "source_id -2.3",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9",
-        "source_id -1.8"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-26",
-      "event_id": "ncei-606471",
-      "selection_score": 9.43,
-      "alternatives": [
-        "ncei-615046",
-        "ncei-606480",
-        "ncei-606347"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "weather_type -7.0",
-        "source_id -5.3",
-        "source_id -4.2",
-        "weather_type -4.8",
-        "source_id -3.6",
-        "region -6.3",
-        "source_id -3.1",
-        "source_id -2.8",
-        "source_id -2.3",
-        "weather_type -2.8",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9",
-        "source_id -1.8",
-        "source_id -1.7"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-27",
-      "event_id": "ncei-1100799",
-      "selection_score": -21.19,
-      "alternatives": [
-        "ncei-613481",
-        "ncei-5580109",
-        "ncei-1069192"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -4.2",
-        "source_id -3.6",
-        "source_id -3.1",
-        "source_id -2.8",
-        "source_id -2.5",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9",
-        "region -3.5",
-        "weather_type -2.3",
-        "source_id -1.8",
-        "source_id -1.7"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-28",
-      "event_id": "ncei-1222045",
-      "selection_score": -24.01,
-      "alternatives": [
-        "ncei-5328121",
-        "ncei-997532",
-        "ncei-610008"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -4.2",
-        "source_id -3.6",
-        "weather_type -4.2",
-        "source_id -3.1",
-        "source_id -2.8",
-        "source_id -2.5",
-        "source_id -2.3",
-        "source_id -2.0",
-        "source_id -1.9",
-        "weather_type -2.3",
-        "source_id -1.8",
-        "source_id -1.7"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-29",
-      "event_id": "ncei-606034",
-      "selection_score": -24.86,
-      "alternatives": [
-        "ncei-207369",
-        "ncei-870174",
-        "ncei-352910"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -4.2",
-        "weather_type -4.8",
-        "source_id -3.6",
-        "source_id -3.1",
-        "source_id -2.8",
-        "source_id -2.5",
-        "source_id -2.3",
-        "weather_type -2.8",
-        "source_id -2.1",
-        "weather_type -2.5",
-        "source_id -1.9",
-        "source_id -1.8",
-        "source_id -1.7"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-30",
-      "event_id": "ncei-992562",
-      "selection_score": -12.48,
-      "alternatives": [
-        "ncei-213635",
-        "ncei-5321592",
-        "ncei-553293"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -4.2",
-        "source_id -3.6",
-        "source_id -3.1",
-        "source_id -2.8",
-        "source_id -2.5",
-        "source_id -2.3",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.8",
-        "source_id -1.7"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2026-12-31",
-      "event_id": "ncei-267577",
-      "selection_score": -20.88,
-      "alternatives": [
-        "ncei-267533",
-        "ncei-275090",
-        "ncei-5425868"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -4.2",
-        "weather_type -4.8",
-        "source_id -3.6",
-        "source_id -3.1",
-        "source_id -2.8",
-        "weather_type -3.4",
-        "source_id -2.5",
-        "source_id -2.3",
-        "region -4.3",
-        "weather_type -2.8",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9",
-        "source_id -1.7"
-      ],
-      "status": "researching"
-    },
-    {
       "planned_date": "2027-01-01",
-      "event_id": "ncei-5590158",
-      "selection_score": -21.02,
+      "event_id": "ncei-792690",
+      "selection_score": 39.93,
       "alternatives": [
-        "ncei-675835",
         "ncei-5685203",
-        "ncei-677250"
+        "ncei-213636",
+        "ncei-73424"
       ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -4.2",
-        "source_id -3.6",
-        "source_id -3.1",
-        "source_id -2.8",
-        "source_id -2.5",
-        "source_id -2.3",
-        "source_id -2.1",
-        "source_id -2.0",
-        "weather_type -2.5",
-        "source_id -1.9",
-        "source_id -1.8"
-      ],
+      "reason_codes": [],
       "status": "researching"
     },
     {
@@ -103737,215 +103059,142 @@
       "selection_score": 42.25,
       "alternatives": [
         "ncei-670350",
-        "ncei-672747",
-        "ncei-494823"
+        "ncei-5590337",
+        "ncei-5684311"
       ],
       "reason_codes": [],
       "status": "researching"
     },
     {
       "planned_date": "2027-01-03",
-      "event_id": "ncei-495260",
-      "selection_score": -13.74,
+      "event_id": "ncei-5279334",
+      "selection_score": 28.54,
       "alternatives": [
-        "ncei-78998",
-        "ncei-1226791",
-        "ncei-5279334"
+        "ncei-5132346",
+        "ncei-10061201",
+        "ncei-78998"
       ],
       "reason_codes": [
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -4.2",
-        "weather_type -4.8",
-        "source_id -3.6",
-        "source_id -3.1",
-        "source_id -2.8",
-        "source_id -2.5",
-        "source_id -2.3",
-        "weather_type -2.8",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9",
-        "source_id -1.8",
-        "source_id -1.7"
+        "source_id -7.1"
       ],
       "status": "researching"
     },
     {
       "planned_date": "2027-01-04",
-      "event_id": "ncei-5680154",
-      "selection_score": -11.94,
+      "event_id": "ncei-13767",
+      "selection_score": 23.2,
       "alternatives": [
-        "ncei-13767",
-        "ncei-5681760",
-        "ncei-5587057"
+        "ncei-5680154",
+        "ncei-5382190",
+        "ncei-5435162"
       ],
       "reason_codes": [
         "source_id -12.0",
-        "source_id -5.3",
-        "source_id -4.2",
-        "source_id -3.6",
-        "source_id -3.1",
-        "source_id -2.8",
-        "source_id -2.5",
-        "source_id -2.3",
-        "region -4.3",
-        "weather_type -2.8",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9",
-        "source_id -1.8",
-        "source_id -1.7"
+        "source_id -5.3"
       ],
       "status": "researching"
     },
     {
       "planned_date": "2027-01-05",
-      "event_id": "ncei-7464",
-      "selection_score": -16.78,
+      "event_id": "ncei-5438281",
+      "selection_score": 8.88,
       "alternatives": [
-        "ncei-74388",
-        "ncei-75066",
-        "ncei-9987249"
+        "ncei-1244414",
+        "ncei-7464",
+        "ncei-991727"
       ],
       "reason_codes": [
         "source_id -12.0",
         "source_id -7.1",
-        "source_id -4.2",
-        "source_id -3.6",
-        "source_id -3.1",
-        "source_id -2.8",
-        "source_id -2.5",
-        "region -4.6",
-        "weather_type -3.1",
-        "source_id -2.3",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9",
-        "source_id -1.8",
-        "source_id -1.7"
+        "source_id -4.2"
       ],
       "status": "researching"
     },
     {
       "planned_date": "2027-01-06",
-      "event_id": "ncei-5341554",
-      "selection_score": -14.21,
+      "event_id": "ncei-5382924",
+      "selection_score": 7.25,
       "alternatives": [
         "ncei-152629",
-        "ncei-5341555",
-        "ncei-5382924"
+        "ncei-5613450",
+        "ncei-554235"
       ],
       "reason_codes": [
         "source_id -12.0",
         "source_id -7.1",
         "source_id -5.3",
-        "source_id -3.6",
-        "source_id -3.1",
-        "source_id -2.8",
-        "source_id -2.5",
-        "weather_type -3.1",
-        "source_id -2.3",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9",
-        "source_id -1.8",
-        "source_id -1.7"
+        "weather_type -4.8",
+        "source_id -3.6"
       ],
       "status": "researching"
     },
     {
       "planned_date": "2027-01-07",
-      "event_id": "ncei-5627163",
-      "selection_score": -9.05,
+      "event_id": "ncei-1230302",
+      "selection_score": 20.39,
       "alternatives": [
-        "ncei-1230302",
         "ncei-1230303",
-        "ncei-73745"
+        "ncei-1230300",
+        "ncei-5627163"
       ],
       "reason_codes": [
         "source_id -12.0",
         "source_id -7.1",
         "source_id -5.3",
+        "region -8.5",
         "source_id -4.2",
-        "weather_type -4.2",
-        "source_id -3.1",
-        "source_id -2.8",
-        "source_id -2.5",
-        "source_id -2.3",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9",
-        "source_id -1.8",
-        "source_id -1.7"
+        "source_id -3.1"
       ],
       "status": "researching"
     },
     {
       "planned_date": "2027-01-08",
-      "event_id": "ncei-1002223",
-      "selection_score": -26.19,
+      "event_id": "ncei-76989",
+      "selection_score": -0.74,
       "alternatives": [
-        "ncei-482663",
-        "ncei-391781",
-        "ncei-65417"
+        "ncei-65417",
+        "ncei-1002223",
+        "ncei-5614191"
       ],
       "reason_codes": [
         "source_id -12.0",
         "source_id -7.1",
         "source_id -5.3",
         "source_id -4.2",
-        "weather_type -4.8",
         "source_id -3.6",
-        "source_id -2.8",
-        "region -5.0",
-        "source_id -2.5",
-        "source_id -2.3",
-        "weather_type -2.8",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9",
-        "source_id -1.8",
-        "source_id -1.7"
+        "source_id -2.8"
       ],
       "status": "researching"
     },
     {
       "planned_date": "2027-01-09",
       "event_id": "ncei-77587",
-      "selection_score": -7.61,
+      "selection_score": 9.49,
       "alternatives": [
         "ncei-1150318",
-        "ncei-5383878",
-        "ncei-494715"
+        "ncei-676620",
+        "ncei-682566"
       ],
       "reason_codes": [
         "source_id -12.0",
         "source_id -7.1",
-        "weather_type -7.0",
         "source_id -5.3",
         "source_id -4.2",
         "source_id -3.6",
+        "weather_type -4.2",
         "source_id -3.1",
-        "source_id -2.5",
-        "source_id -2.3",
-        "source_id -2.1",
-        "source_id -2.0",
-        "weather_type -2.5",
-        "source_id -1.9",
-        "source_id -1.8",
-        "source_id -1.7"
+        "source_id -2.5"
       ],
       "status": "researching"
     },
     {
       "planned_date": "2027-01-10",
       "event_id": "ncei-10047381",
-      "selection_score": 5.52,
+      "selection_score": 7.32,
       "alternatives": [
         "ncei-10047382",
-        "ncei-75528",
-        "ncei-493039"
+        "ncei-5588989",
+        "ncei-5538285"
       ],
       "reason_codes": [
         "source_id -12.0",
@@ -103953,25 +103202,21 @@
         "source_id -5.3",
         "source_id -4.2",
         "source_id -3.6",
+        "region -6.3",
+        "weather_type -4.2",
         "source_id -3.1",
         "source_id -2.8",
-        "source_id -2.3",
-        "weather_type -2.8",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9",
-        "source_id -1.8",
-        "source_id -1.7"
+        "source_id -2.3"
       ],
       "status": "researching"
     },
     {
       "planned_date": "2027-01-11",
-      "event_id": "ncei-867163",
-      "selection_score": -23.69,
+      "event_id": "ncei-428112",
+      "selection_score": -11.99,
       "alternatives": [
         "ncei-5664801",
-        "ncei-428112",
+        "ncei-867163",
         "ncei-5599744"
       ],
       "reason_codes": [
@@ -103979,56 +103224,46 @@
         "source_id -7.1",
         "source_id -5.3",
         "source_id -4.2",
+        "weather_type -4.8",
         "source_id -3.6",
-        "weather_type -4.2",
         "source_id -3.1",
         "source_id -2.8",
         "source_id -2.5",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9",
-        "source_id -1.8",
-        "source_id -1.7"
+        "weather_type -2.8",
+        "source_id -2.1"
       ],
       "status": "researching"
     },
     {
       "planned_date": "2027-01-12",
-      "event_id": "ncei-1158557",
-      "selection_score": -11.77,
+      "event_id": "ncei-5276997",
+      "selection_score": -7.89,
       "alternatives": [
         "ncei-1076639",
         "ncei-5482100",
-        "ncei-12545"
+        "ncei-1150260"
       ],
       "reason_codes": [
         "source_id -12.0",
         "source_id -7.1",
         "source_id -5.3",
-        "weather_type -5.7",
         "source_id -4.2",
         "source_id -3.6",
         "source_id -3.1",
-        "region -5.6",
         "source_id -2.8",
         "source_id -2.5",
-        "weather_type -3.1",
         "source_id -2.3",
-        "source_id -2.0",
-        "source_id -1.9",
-        "source_id -1.8",
-        "weather_type -2.2",
-        "source_id -1.7"
+        "source_id -2.0"
       ],
       "status": "researching"
     },
     {
       "planned_date": "2027-01-13",
       "event_id": "ncei-556171",
-      "selection_score": -21.32,
+      "selection_score": -18.12,
       "alternatives": [
         "ncei-12919",
-        "ncei-9977487",
+        "ncei-548128",
         "ncei-431749"
       ],
       "reason_codes": [
@@ -104039,42 +103274,39 @@
         "source_id -3.6",
         "source_id -3.1",
         "source_id -2.8",
+        "weather_type -3.4",
         "source_id -2.5",
-        "weather_type -3.1",
         "source_id -2.3",
         "source_id -2.1",
-        "source_id -1.9",
-        "source_id -1.8",
-        "source_id -1.7"
+        "source_id -1.9"
       ],
       "status": "researching"
     },
     {
       "planned_date": "2027-01-14",
-      "event_id": "ncei-548519",
-      "selection_score": -28.22,
+      "event_id": "ncei-1159655",
+      "selection_score": -23.19,
       "alternatives": [
-        "ncei-11466",
-        "ncei-5342810",
-        "ncei-1159655"
+        "ncei-548519",
+        "ncei-1147721",
+        "ncei-1158525"
       ],
       "reason_codes": [
         "source_id -12.0",
         "source_id -7.1",
+        "weather_type -7.0",
         "source_id -5.3",
         "source_id -4.2",
-        "weather_type -4.8",
         "source_id -3.6",
         "source_id -3.1",
         "source_id -2.8",
-        "region -5.0",
         "weather_type -3.4",
         "source_id -2.5",
         "source_id -2.3",
         "source_id -2.1",
         "source_id -2.0",
-        "source_id -1.8",
-        "source_id -1.7"
+        "weather_type -2.3",
+        "source_id -1.8"
       ],
       "status": "researching"
     },
@@ -104083,9 +103315,9 @@
       "event_id": "nhc-al012016-20160115-landfall_marker",
       "selection_score": 32.15,
       "alternatives": [
-        "ncei-5586557",
         "ncei-5588037",
-        "ncei-5433699"
+        "ncei-1073902",
+        "ncei-550216"
       ],
       "reason_codes": [
         "region -3.5",
@@ -104097,28 +103329,27 @@
     {
       "planned_date": "2027-01-16",
       "event_id": "ncei-498453",
-      "selection_score": -20.49,
+      "selection_score": -14.19,
       "alternatives": [
-        "ncei-141258",
-        "ncei-937967",
-        "ncei-5627631"
+        "ncei-5627631",
+        "ncei-1004403",
+        "ncei-141258"
       ],
       "reason_codes": [
-        "weather_type -9.5",
         "source_id -7.1",
         "source_id -5.3",
         "source_id -4.2",
+        "region -7.2",
         "source_id -3.6",
         "source_id -3.1",
         "weather_type -3.7",
         "source_id -2.8",
         "source_id -2.5",
         "source_id -2.3",
-        "weather_type -2.8",
         "source_id -2.1",
         "source_id -2.0",
         "source_id -1.9",
-        "region -3.5",
+        "weather_type -2.3",
         "source_id -1.8"
       ],
       "status": "researching"
@@ -104126,7 +103357,7 @@
     {
       "planned_date": "2027-01-17",
       "event_id": "ncei-5685378",
-      "selection_score": 17.07,
+      "selection_score": 8.57,
       "alternatives": [
         "nhc-al012023-20230117-landfall_marker",
         "ncei-609389",
@@ -104134,6 +103365,7 @@
       ],
       "reason_codes": [
         "source_id -12.0",
+        "region -10.5",
         "source_id -5.3",
         "source_id -4.2",
         "source_id -3.6",
@@ -104142,10 +103374,10 @@
         "source_id -2.8",
         "source_id -2.5",
         "source_id -2.3",
-        "region -4.3",
         "source_id -2.1",
         "source_id -2.0",
         "source_id -1.9",
+        "weather_type -2.3",
         "source_id -1.8",
         "source_id -1.7"
       ],
@@ -104153,47 +103385,21 @@
     },
     {
       "planned_date": "2027-01-18",
-      "event_id": "ncei-554797",
-      "selection_score": -12.78,
+      "event_id": "ncei-213616",
+      "selection_score": -20.98,
       "alternatives": [
-        "ncei-554798",
-        "ncei-598140",
-        "ncei-549362"
+        "ncei-554797",
+        "ncei-357149",
+        "ncei-554798"
       ],
       "reason_codes": [
         "source_id -12.0",
         "source_id -7.1",
+        "weather_type -5.7",
         "source_id -4.2",
         "source_id -3.6",
-        "weather_type -4.2",
         "source_id -3.1",
-        "source_id -2.8",
-        "source_id -2.5",
-        "source_id -2.3",
-        "weather_type -2.8",
-        "source_id -2.1",
-        "source_id -2.0",
-        "source_id -1.9",
-        "source_id -1.8",
-        "source_id -1.7"
-      ],
-      "status": "researching"
-    },
-    {
-      "planned_date": "2027-01-19",
-      "event_id": "ncei-5541122",
-      "selection_score": -12.39,
-      "alternatives": [
-        "ncei-150246",
-        "ncei-73357",
-        "ncei-5569986"
-      ],
-      "reason_codes": [
-        "source_id -12.0",
-        "source_id -7.1",
-        "source_id -5.3",
-        "source_id -3.6",
-        "source_id -3.1",
+        "weather_type -3.7",
         "source_id -2.8",
         "source_id -2.5",
         "source_id -2.3",
@@ -104207,13 +103413,41 @@
       "status": "researching"
     },
     {
+      "planned_date": "2027-01-19",
+      "event_id": "ncei-5569986",
+      "selection_score": -11.95,
+      "alternatives": [
+        "ncei-5541122",
+        "ncei-150246",
+        "ncei-5569819"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "weather_type -2.6",
+        "source_id -2.0",
+        "source_id -1.9",
+        "region -3.5",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
       "planned_date": "2027-01-20",
       "event_id": "ncei-427488",
       "selection_score": -25.18,
       "alternatives": [
-        "ncei-11206",
         "ncei-203520",
-        "ncei-358004"
+        "ncei-5130311",
+        "ncei-1231497"
       ],
       "reason_codes": [
         "source_id -12.0",
@@ -104294,29 +103528,28 @@
     },
     {
       "planned_date": "2027-01-23",
-      "event_id": "ncei-5126874",
-      "selection_score": -27.42,
+      "event_id": "ncei-865786",
+      "selection_score": -25.19,
       "alternatives": [
         "ncei-10049738",
-        "ncei-1143589",
-        "ncei-865786"
+        "ncei-10049739",
+        "ncei-5126874"
       ],
       "reason_codes": [
         "source_id -12.0",
         "source_id -7.1",
         "source_id -5.3",
         "source_id -4.2",
-        "weather_type -4.8",
         "source_id -3.6",
         "source_id -3.1",
-        "region -5.6",
+        "weather_type -3.7",
         "source_id -2.8",
         "source_id -2.3",
         "source_id -2.1",
-        "weather_type -2.6",
         "source_id -2.0",
         "source_id -1.9",
         "source_id -1.8",
+        "weather_type -2.2",
         "source_id -1.7"
       ],
       "status": "researching"
@@ -104326,9 +103559,9 @@
       "event_id": "ncei-10056801",
       "selection_score": -16.72,
       "alternatives": [
-        "ncei-9978062",
         "ncei-429887",
-        "ncei-10056793"
+        "ncei-431502",
+        "ncei-431484"
       ],
       "reason_codes": [
         "source_id -12.0",
@@ -104354,15 +103587,14 @@
     {
       "planned_date": "2027-01-25",
       "event_id": "ncei-5599773",
-      "selection_score": -29.35,
+      "selection_score": -22.35,
       "alternatives": [
-        "ncei-359050",
         "ncei-5486154",
-        "ncei-1231003"
+        "ncei-5129543",
+        "ncei-359050"
       ],
       "reason_codes": [
         "source_id -12.0",
-        "weather_type -9.5",
         "source_id -7.1",
         "source_id -5.3",
         "source_id -4.2",
@@ -104372,38 +103604,39 @@
         "source_id -2.8",
         "source_id -2.5",
         "source_id -2.3",
+        "weather_type -2.6",
         "source_id -2.0",
         "source_id -1.9",
-        "weather_type -2.3",
         "source_id -1.8",
+        "weather_type -2.2",
         "source_id -1.7"
       ],
       "status": "researching"
     },
     {
       "planned_date": "2027-01-26",
-      "event_id": "ncei-213638",
-      "selection_score": -41.02,
+      "event_id": "ncei-5127204",
+      "selection_score": -40.12,
       "alternatives": [
-        "ncei-148832",
-        "ncei-5127204",
-        "ncei-10152145"
+        "ncei-5381715",
+        "ncei-213638",
+        "ncei-152830"
       ],
       "reason_codes": [
+        "weather_type -16.0",
         "source_id -12.0",
-        "region -14.3",
         "source_id -7.1",
         "source_id -5.3",
         "source_id -4.2",
         "source_id -3.6",
-        "weather_type -4.2",
         "source_id -3.1",
         "source_id -2.8",
+        "weather_type -3.4",
         "source_id -2.5",
         "source_id -2.3",
         "source_id -2.1",
+        "weather_type -2.5",
         "source_id -1.9",
-        "weather_type -2.3",
         "source_id -1.8",
         "source_id -1.7"
       ],
@@ -104414,9 +103647,9 @@
       "event_id": "ncei-1072875",
       "selection_score": -26.58,
       "alternatives": [
-        "ncei-150722",
-        "ncei-149357",
-        "ncei-143094"
+        "ncei-5130140",
+        "ncei-5433536",
+        "ncei-492819"
       ],
       "reason_codes": [
         "source_id -12.0",
@@ -104438,26 +103671,25 @@
     },
     {
       "planned_date": "2027-01-28",
-      "event_id": "ncei-1072116",
-      "selection_score": -26.74,
+      "event_id": "ncei-5434636",
+      "selection_score": -26.42,
       "alternatives": [
-        "ncei-500996",
-        "ncei-5434636",
-        "ncei-5434731"
+        "ncei-5434731",
+        "ncei-12611",
+        "ncei-1072116"
       ],
       "reason_codes": [
         "source_id -12.0",
         "source_id -7.1",
-        "weather_type -7.0",
         "source_id -5.3",
         "source_id -4.2",
-        "weather_type -4.8",
         "source_id -3.6",
         "source_id -3.1",
         "source_id -2.8",
+        "weather_type -3.4",
         "source_id -2.5",
+        "region -4.6",
         "source_id -2.3",
-        "weather_type -2.8",
         "source_id -2.1",
         "source_id -2.0",
         "source_id -1.9",
@@ -104470,9 +103702,9 @@
       "event_id": "ncei-356780",
       "selection_score": 1.35,
       "alternatives": [
-        "ncei-1150332",
         "ncei-74499",
-        "ncei-938895"
+        "ncei-1150332",
+        "ncei-213044"
       ],
       "reason_codes": [
         "source_id -12.0",
@@ -104494,12 +103726,69 @@
     },
     {
       "planned_date": "2027-01-30",
-      "event_id": "ncei-804387",
-      "selection_score": -28.76,
+      "event_id": "ncei-1075739",
+      "selection_score": -27.42,
       "alternatives": [
-        "ncei-804848",
-        "ncei-1075739",
-        "ncei-5538557"
+        "ncei-867068",
+        "ncei-804387",
+        "ncei-804848"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "weather_type -5.7",
+        "source_id -4.2",
+        "weather_type -4.8",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "weather_type -2.5",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-01-31",
+      "event_id": "ncei-867918",
+      "selection_score": -24.27,
+      "alternatives": [
+        "ncei-5229075",
+        "ncei-615345",
+        "ncei-10046217"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-01",
+      "event_id": "ncei-949715",
+      "selection_score": -16.65,
+      "alternatives": [
+        "ncei-5541879",
+        "ncei-18540",
+        "ncei-615978"
       ],
       "reason_codes": [
         "source_id -12.0",
@@ -104512,11 +103801,822 @@
         "source_id -2.8",
         "source_id -2.5",
         "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "weather_type -2.5",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-02",
+      "event_id": "nhc-cp011992-19920202-peak_wind",
+      "selection_score": 15.0,
+      "alternatives": [
+        "ncei-18950",
+        "ncei-18948",
+        "ncei-995524"
+      ],
+      "reason_codes": [
+        "offshore_peak_without_impact_corroboration -26"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-03",
+      "event_id": "ncei-5324227",
+      "selection_score": -7.81,
+      "alternatives": [
+        "ncei-740979",
+        "ncei-5671477",
+        "ncei-731151"
+      ],
+      "reason_codes": [
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "region -4.6",
+        "source_id -2.3",
+        "source_id -2.1",
+        "weather_type -2.6",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-04",
+      "event_id": "ncei-10048406",
+      "selection_score": -21.75,
+      "alternatives": [
+        "ncei-1162818",
+        "ncei-14175",
+        "ncei-215979"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "weather_type -2.6",
+        "source_id -2.0",
+        "source_id -1.9",
+        "weather_type -2.3",
+        "source_id -1.8",
+        "region -3.3",
+        "weather_type -2.2",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-05",
+      "event_id": "ncei-79653",
+      "selection_score": -6.38,
+      "alternatives": [
+        "ncei-81043",
+        "ncei-79138",
+        "ncei-87107"
+      ],
+      "reason_codes": [
+        "weather_type -16.0",
+        "source_id -12.0",
+        "source_id -7.1",
+        "region -8.5",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "weather_type -2.5",
+        "source_id -1.9",
+        "source_id -1.8",
+        "weather_type -2.2",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-06",
+      "event_id": "ncei-5558048",
+      "selection_score": -10.35,
+      "alternatives": [
+        "ncei-83608",
+        "ncei-944502",
+        "ncei-436974"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
         "weather_type -2.8",
         "source_id -2.1",
         "source_id -2.0",
         "source_id -1.9",
-        "region -3.5",
+        "source_id -1.8",
+        "region -3.3",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-07",
+      "event_id": "ncei-681794",
+      "selection_score": -26.39,
+      "alternatives": [
+        "ncei-1239634",
+        "ncei-5283471",
+        "ncei-502441"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.1",
+        "source_id -2.8",
+        "weather_type -3.4",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "weather_type -2.5",
+        "source_id -1.9",
+        "weather_type -2.3",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-08",
+      "event_id": "ncei-5287192",
+      "selection_score": -40.26,
+      "alternatives": [
+        "ncei-436907",
+        "ncei-435864",
+        "ncei-436908"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "region -14.3",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "weather_type -4.8",
+        "source_id -3.6",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-09",
+      "event_id": "ncei-558198",
+      "selection_score": -28.1,
+      "alternatives": [
+        "ncei-80290",
+        "ncei-5231314",
+        "ncei-212787"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "weather_type -9.5",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.5",
+        "source_id -2.3",
+        "weather_type -2.8",
+        "source_id -2.1",
+        "source_id -2.0",
+        "region -3.7",
+        "source_id -1.9",
+        "source_id -1.8",
+        "weather_type -2.2",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-10",
+      "event_id": "ncei-10062654",
+      "selection_score": 9.43,
+      "alternatives": [
+        "ncei-10062651",
+        "ncei-154267",
+        "ncei-433413"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "weather_type -4.8",
+        "source_id -3.6",
+        "weather_type -4.2",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-11",
+      "event_id": "ncei-941532",
+      "selection_score": -16.27,
+      "alternatives": [
+        "ncei-151754",
+        "ncei-941525",
+        "ncei-156157"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "weather_type -9.5",
+        "source_id -7.1",
+        "source_id -5.3",
+        "weather_type -5.7",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.1",
+        "source_id -2.0",
+        "region -3.7",
+        "weather_type -2.5",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-12",
+      "event_id": "ncei-10032626",
+      "selection_score": -10.13,
+      "alternatives": [
+        "ncei-10032628",
+        "ncei-10032625",
+        "ncei-945986"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "weather_type -9.5",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "weather_type -3.7",
+        "source_id -2.8",
+        "region -5.0",
+        "weather_type -3.4",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-13",
+      "event_id": "ncei-5132156",
+      "selection_score": -8.57,
+      "alternatives": [
+        "ncei-944215",
+        "ncei-1239953",
+        "ncei-611703"
+      ],
+      "reason_codes": [
+        "weather_type -16.0",
+        "source_id -12.0",
+        "source_id -7.1",
+        "weather_type -7.0",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "weather_type -3.4",
+        "source_id -2.5",
+        "weather_type -3.1",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-14",
+      "event_id": "ncei-942630",
+      "selection_score": -15.53,
+      "alternatives": [
+        "ncei-943791",
+        "ncei-942629",
+        "ncei-208256"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "region -10.5",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "weather_type -2.3",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-15",
+      "event_id": "ncei-1238735",
+      "selection_score": -18.06,
+      "alternatives": [
+        "ncei-5492160",
+        "ncei-1236440",
+        "ncei-5230146"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "weather_type -3.1",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-16",
+      "event_id": "ncei-10314175",
+      "selection_score": -19.22,
+      "alternatives": [
+        "ncei-1237608",
+        "ncei-1083288",
+        "ncei-5234271"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "region -10.5",
+        "weather_type -7.0",
+        "source_id -5.3",
+        "weather_type -5.7",
+        "source_id -4.2",
+        "source_id -3.6",
+        "weather_type -4.2",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "weather_type -2.6",
+        "source_id -2.0",
+        "weather_type -2.5",
+        "source_id -1.9",
+        "source_id -1.8"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-17",
+      "event_id": "ncei-1011171",
+      "selection_score": -24.49,
+      "alternatives": [
+        "ncei-282670",
+        "ncei-943528",
+        "ncei-564047"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "weather_type -4.2",
+        "source_id -3.1",
+        "source_id -2.8",
+        "weather_type -3.4",
+        "source_id -2.5",
+        "source_id -2.3",
+        "weather_type -2.8",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-18",
+      "event_id": "ncei-5492294",
+      "selection_score": -35.78,
+      "alternatives": [
+        "ncei-554273",
+        "ncei-552553",
+        "ncei-5128826"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "weather_type -5.7",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "region -5.0",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-19",
+      "event_id": "ncei-5586136",
+      "selection_score": -33.08,
+      "alternatives": [
+        "ncei-5129586",
+        "ncei-731146",
+        "ncei-151029"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "weather_type -5.7",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "weather_type -2.3",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-20",
+      "event_id": "ncei-5540165",
+      "selection_score": -36.79,
+      "alternatives": [
+        "ncei-559578",
+        "ncei-563329",
+        "ncei-5134939"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "weather_type -7.0",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "weather_type -3.1",
+        "source_id -2.3",
+        "source_id -2.1",
+        "weather_type -2.6",
+        "source_id -2.0",
+        "source_id -1.9",
+        "weather_type -2.3",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-21",
+      "event_id": "ncei-10048638",
+      "selection_score": 5.16,
+      "alternatives": [
+        "ncei-10048637",
+        "ncei-10048634",
+        "ncei-10349195"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "weather_type -4.8",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "weather_type -3.4",
+        "source_id -2.5",
+        "region -4.6",
+        "weather_type -3.1",
+        "source_id -2.3",
+        "source_id -2.1",
+        "weather_type -2.6",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-22",
+      "event_id": "ncei-678115",
+      "selection_score": -33.29,
+      "alternatives": [
+        "ncei-504848",
+        "ncei-5343310",
+        "ncei-5643841"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "region -8.5",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "region -3.7",
+        "source_id -1.9",
+        "source_id -1.8",
+        "weather_type -2.2",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-23",
+      "event_id": "ncei-5641811",
+      "selection_score": -7.25,
+      "alternatives": [
+        "ncei-5643842",
+        "ncei-5630027",
+        "ncei-5631320"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "weather_type -9.5",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "region -5.6",
+        "weather_type -3.7",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "region -4.3",
+        "weather_type -2.8",
+        "source_id -2.1",
+        "weather_type -2.6",
+        "source_id -2.0",
+        "source_id -1.9",
+        "weather_type -2.3",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-24",
+      "event_id": "ncei-281069",
+      "selection_score": -21.99,
+      "alternatives": [
+        "ncei-1010856",
+        "ncei-5232920",
+        "ncei-621853"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "weather_type -4.8",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "weather_type -3.1",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-25",
+      "event_id": "ncei-5552404",
+      "selection_score": -16.06,
+      "alternatives": [
+        "ncei-362534",
+        "ncei-14668",
+        "ncei-563908"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-26",
+      "event_id": "ncei-813103",
+      "selection_score": -32.09,
+      "alternatives": [
+        "ncei-1082871",
+        "ncei-10049561",
+        "ncei-5602326"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "weather_type -4.2",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "weather_type -3.1",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-27",
+      "event_id": "ncei-1233415",
+      "selection_score": -21.56,
+      "alternatives": [
+        "ncei-1153834",
+        "ncei-1205694",
+        "ncei-5490663"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "weather_type -4.8",
+        "source_id -3.6",
+        "source_id -3.1",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-02-28",
+      "event_id": "ncei-10064271",
+      "selection_score": -5.07,
+      "alternatives": [
+        "ncei-677516",
+        "ncei-674614",
+        "ncei-359087"
+      ],
+      "reason_codes": [
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "weather_type -4.8",
+        "source_id -3.6",
+        "source_id -3.1",
+        "region -5.6",
+        "weather_type -3.7",
+        "source_id -2.8",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "weather_type -2.5",
+        "source_id -1.9",
+        "source_id -1.8",
+        "source_id -1.7"
+      ],
+      "status": "researching"
+    },
+    {
+      "planned_date": "2027-03-01",
+      "event_id": "ncei-5592927",
+      "selection_score": -5.38,
+      "alternatives": [
+        "ncei-5592919",
+        "ncei-5592933",
+        "ncei-22399"
+      ],
+      "reason_codes": [
+        "weather_type -16.0",
+        "source_id -12.0",
+        "source_id -7.1",
+        "source_id -5.3",
+        "source_id -4.2",
+        "source_id -3.6",
+        "weather_type -4.2",
+        "source_id -3.1",
+        "source_id -2.8",
+        "weather_type -3.4",
+        "source_id -2.5",
+        "source_id -2.3",
+        "source_id -2.1",
+        "source_id -2.0",
+        "source_id -1.9",
+        "weather_type -2.3",
         "source_id -1.8",
         "source_id -1.7"
       ],
